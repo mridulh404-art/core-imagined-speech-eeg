@@ -1,0 +1,27 @@
+DEVELOPMENT PROTOCOL D-v3 - written 2026-10-31, before any D-v3 result. Development only; the selected model must be confirmed on new data.
+
+1. PURPOSE: test three fixes for the CORE v2 weaknesses measured in exploratory diagnosis X2 (plan v4 data):
+   overfitting (training 0.982 vs test 0.258), vote dilution by near-chance buildings, and too little training data (learning curve still rising).
+2. DISCLOSURE: X2 was computed on BCI2020 test runs, after plan v4 was finished. All six datasets below have been seen; this is development,
+   not confirmation. Gamma buildings (30-45, 55-100 Hz) are excluded on purpose: X2 showed they are the strongest single buildings even after
+   regression, and scalp EEG above about 20 Hz is dominated by muscle (Whitham et al. 2007).
+3. VARIANTS: CORE v2 (frozen, dev_v2.py sha256 96717ff7...ba67) x three fixes, all 8 combinations, no tuning of any setting:
+   PCA - per building, after z-scoring and regression, PCA fitted on training rows; k = min(features, floor(training rows / 10))
+         (about 10 training samples per dimension; small-sample guidance, Raudys & Jain 1991).
+   WV  - weighted vote; weight of a building = max(0, balanced accuracy of that building in a stratified inner 5-fold CV over the
+         participant's own training trials (seed 42; fewer folds if a class has fewer than 5 trials) - chance); all zero -> equal vote.
+   XS  - cross-participant training: Euclidean alignment of each participant's trials by the inverse square root of their mean
+         spatial covariance over all their trials (label-free; He & Wu 2020); training rows = own training trials + all trials of the
+         other participants of the same dataset and recording type (same labels, channels, window). No other participant -> own data only.
+4. DATA, FOLDS: Robot P04-P15 silent (leave-one-block-out), Thinking out loud P01-P10 inner (leave-one-session-out), Aguilera traditional
+   and gamified, FEIS, KaraOne (plan v3 primary folds; Aguilera unit = mean of traditional and gamified), BCI2020 S01-S15 (train run-00,
+   test runs 01+02). Same cleaned epochs, windows and trials as before.
+5. SCORE: balanced accuracy after fold-wise OLS regression of every building on vEOG22 (as before) + vEMG2 (log multitaper power
+   30-45 and 55-100 Hz averaged over all channels; one rule for every dataset), minus chance. Dataset score = mean over participants;
+   overall score = mean of dataset scores weighted by sqrt(N participants).
+6. SELECTION RULE: eligible = variants with overall score > CORE v2 AND a positive gain in at least 4 of the 6 datasets.
+   Winner = the eligible variant with the highest overall score; any eligible variant within 0.005 of it with fewer fixes wins instead.
+   No eligible variant -> CORE v2 is kept. Reported in addition: leave-one-dataset-out (rule applied to 5 datasets, gain on the 6th).
+7. CHECK: CORE v2 without regression must reproduce the earlier results (D-v2, Tier 2 CORE v2, plan v4) within 1e-9, otherwise stop.
+8. AFTER: the winner is frozen (code sha) and confirmed only on data not used here (new recordings or an unused public dataset),
+   under a new pre-registered plan.

@@ -1,0 +1,53 @@
+{
+ "source": "github.com/scottwellington/FEIS",
+ "tags": {
+  "v1.1": "7e726fd4759931da36bdd699cc8a0b1a085c1409",
+  "v1.0": "812ea49cc32bb552181ec9edc6c5c7904f92c4a7"
+ },
+ "full_eeg_zip_git_blob": {
+  "01": "45761a3d64cfadc1c2c22df025c7e09785ad9419",
+  "02": "f7397e6cfdfcc39ad7de5eb1fad93aa18f00217c",
+  "03": "42147c9dc575f9f082c357943f2989b542ed4cc6",
+  "04": "96651a5f1f1fe69246f3cd1fed85ddc2e721a044",
+  "05": "75b7e18730875133bc70525a36bf918ba38dba06",
+  "06": "9ca2c8c916d6b92aa3c5b81c7aeee6fa72fd685d",
+  "07": "8e43be0ccbc465437f7dd613eceae0a18af4a368",
+  "08": "375be07da295dad7eca2b458a7e17e2dd7bd0470",
+  "09": "17ee6cd66668b7272c35860ff9dca4a774701fb7",
+  "10": "5aca5db2e59a4f44961d60bb697bf7e4cce47ece",
+  "11": "49bd661077cc40ad1abe463bb764926129eac8fb",
+  "12": "a1c4886e5636b8ce928f120d3d485c4aa6ec05ae",
+  "13": "7653ebb28a622462fe599ed35fe8520105fa7e39",
+  "14": "3c3b0cb91d687bbad8bcd18bdbf2b1e4685313ec",
+  "15": "59b7b46f2554678a723db00782d37f69b5e039ea",
+  "16": "1dcc02db5bd99915c959c02d0d6da8304ef103d5",
+  "17": "f3e6701be324f21051de5e28b5d56c491698fd58",
+  "18": "b5cbf6720b5ab285ca2433ccad301933af2b35a7",
+  "19": "5fe06a60e560b0d08c5ded99b6562f609f120fdd",
+  "20": "43dac9346d7aa4145d0f1e87fa1961ba7741bdad",
+  "21": "38f3e830da2a224762190b3eb0520a961924becc"
+ },
+ "same_in_v1_0": {
+  "01": true,
+  "02": true,
+  "03": true,
+  "04": true,
+  "05": true,
+  "06": true,
+  "07": true,
+  "08": true,
+  "09": true,
+  "10": true,
+  "11": true,
+  "12": true,
+  "13": true,
+  "14": true,
+  "15": true,
+  "16": true,
+  "17": true,
+  "18": true,
+  "19": true,
+  "20": true,
+  "21": true
+ }
+}

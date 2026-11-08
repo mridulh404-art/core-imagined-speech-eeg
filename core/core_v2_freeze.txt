@@ -1,0 +1,14 @@
+CORE v2 FREEZE RECORD  (2026-10-29 23:03)
+Selected by protocol D-v2 rule on development data only (robot P04-P15 silent, Thinking out loud P01-P10 inner).
+DEFINITION
+- Buildings: unchanged 7 (theta, alpha, lowbeta, highbeta, cov [OAS + Riemannian tangent space], wavelet [db4 D3-D5], stats [Hjorth]); features exactly as frozen CORE.
+- Per fold: z-score each building on training trials; optional fold-wise virtual-EOG OLS regression (addendum D) when reported 'after regression'.
+- Per building classifier: shrinkage LDA, Ledoit-Wolf shrinkage (identical to sklearn LinearDiscriminantAnalysis solver='lsqr', shrinkage='auto'; Woodbury implementation dev_v2.lda_logp).
+- Vote: equal average of the 7 buildings' class probabilities; prediction = argmax.
+- No stacking, no temporal building.
+DEVELOPMENT RESULT (mean accuracy - chance, after vEOG regression): CORE v2 +0.0157 vs CORE v1 +0.0087; 13/22 participants better. Gain is small; best-of-8 selection -> confirmation only on new data (plan v4).
+FILES (sha256)
+47eafd61bef49c574e3e07c50e88a951a4e1c840ca9a561e1eb50c1b9ace598e  dev_protocol_D-v2.txt
+96717ff748daa4c8982bcd1c2d3b9741f93d8cd4009eb1c9b0c8f65fa51aba67  dev_v2.py
+09e5fa0ba8c411048c2b10a498dfc2543f535888269da81b1f5ddb9baf900949  dev_v2_results\dev_v2_summary.csv
+3bc2f723a95681fc00653f1771a7ac7c003848e57a1415b339cc4f2cf9bc469e  dev_v2_results\dev_v2_per_participant.csv

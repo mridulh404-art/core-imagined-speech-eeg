@@ -1,0 +1,14 @@
+Written 2026-10-29 21:05:48
+ERRATUM E-5 TO ANALYSIS PLAN v3 - FEIS download route (no change to data version, rules or analysis)
+Written before any FEIS participant is preprocessed or decoded.
+E5.1 Reason. The Zenodo archives named in E-3 E3.3 could not be downloaded from the author's connection (over about 3 hours and 40
+     attempts: repeated server disconnects, < 1 kB/s, 4.5 percent of 1.57 GB received).
+E5.2 Route. The Zenodo FEIS files are archives of the authors' GitHub repository (github.com/scottwellington/FEIS); its release tags
+     are v1.0 (commit 812ea49cc32bb552181ec9edc6c5c7904f92c4a7) and v1.1 (commit 7e726fd4759931da36bdd699cc8a0b1a085c1409). The 21
+     files experiments/NN/full_eeg.zip were downloaded from tag v1.1 (the version E-3 E3.3 uses). Each download was verified by its
+     git blob fingerprint (SHA-1 of the exact bytes) against the repository tree of tag v1.1.
+E5.3 Version identity. For all 21 participants the git blob of experiments/NN/full_eeg.zip is identical in tags v1.0 and v1.1, so the
+     English EEG files are byte-identical in both versions (this replaces the Zenodo byte comparison planned in E-3 E3.3).
+E5.4 Integrity (plan v3 2.4): all 21 PASS - 16 phonemes, thinking stage 1280 samples (5 s at 256 Hz) in every epoch, 160 epochs
+     (participant 12: 112 epochs, 7 per phoneme, as stated in the authors' readme), at least 5 per phoneme. Provenance with all
+     fingerprints: feis/feis_github_provenance.json (sha256 d7cb5aa5a8f7a7de1ebdce739570021cb175fcdcd927eb16dc59b26b1d4a1b2e).

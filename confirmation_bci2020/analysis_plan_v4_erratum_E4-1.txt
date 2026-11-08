@@ -1,0 +1,5 @@
+ERRATUM E4-1 to analysis plan v4 (sha256 edae2faf7de1f13e361f2a3f77d2bba12b456e31901da81f8ccb35c6216ab368), written 2026-10-30 at download; no EEG file has been opened.
+Section 2.1 gives the EDF location as .../nm000113/objects/<path>. That path returns HTTP 403: NEMAR's bucket allows
+anonymous reads only of git-annex content-addressed objects, .../nm000113/objects/SHA256E-s<size>--<sha256>.edf
+(eegdash 0.9.1, eegdash/dataset/base.py). The EDF files are therefore fetched by that key. The key is built from the
+size and SHA-256 in Appendix A, and every file is still verified against Appendix A. Nothing else changes.

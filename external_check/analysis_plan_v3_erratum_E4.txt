@@ -1,0 +1,15 @@
+Written 2026-10-29 14:14:02
+ERRATUM E-4 TO ANALYSIS PLAN v3 - unrecognised 'Said' entries in the Aguilera error sheet (E-2 E2.3)
+Written before gamified S07 and S15 are processed. No group statistic of any unit has been computed.
+E4.1 Facts. Under E-2 E2.3 the run stopped gamified S07 and S15 because one Said cell each is not a recognised code:
+     S07 TRACK 3 sheet row 19 (trial index 97), Expected AVANZAR, Said 'a.'; S15 TRACK 3 sheet row 30 (trial index 108),
+     Expected DERECHA, Said 'e'. For all 15 sheets, the explicitly coded errors (Incorrect word / Vocalized before cue / No word)
+     equal the error total the authors wrote at the top of the sheet (column H), including S07 (2 = 2) and S15 (2 = 2).
+     The two cells are therefore not counted as errors by the authors.
+E4.2 Rule. An unrecognised Said entry is counted as a correct trial when the coded errors of that sheet equal the authors' total
+     ('NO ERRORS' = 0, 'N ERROR(S)' or 'N Errores' = N); otherwise the participant still stops. This applies to S07 and S15 only
+     (no other sheet has unrecognised entries). The rule uses the spreadsheet only; no EEG, labels-to-EEG mapping or result was used.
+E4.3 Correction of a statement made during the work: it was first suggested that the two cells might be extra errors; the full
+     15-sheet check showed this was wrong, and the rule follows the authors' totals instead.
+E4.4 Implementation: two places in the run script (a function that reads the authors' total; the stop replaced by this rule);
+     the patch prints the script's SHA-256 before and after.

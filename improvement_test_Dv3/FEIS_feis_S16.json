@@ -1,0 +1,1 @@
+{"dataset": "FEIS", "unit": "feis S16", "part": "S16", "chance": 0.0625, "N_pool": 1, "CORE v2": 0.0625, "XS": 0.03125, "WV": 0.09375, "WV+XS": 0.01875, "PCA": 0.1, "PCA+XS": 0.0375, "PCA+WV": 0.06875, "PCA+WV+XS": 0.03125, "noCR": 0.075, "ref_noCR": 0.075}

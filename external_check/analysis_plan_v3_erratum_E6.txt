@@ -1,0 +1,19 @@
+Written 2026-10-29 21:42:06
+ERRATUM E-6 TO ANALYSIS PLAN v3 - FEIS recordings that the pre-registered pipeline cannot process
+E6.1 Facts. Under plan v3 + E-1..E-5, the PREP robust reference (pyprep, RANSAC off as required for low-density montages) stopped with
+     "RobustReference:TooManyBad - not enough good channels" for 16 of 21 FEIS participants (S01, S02, S04, S05, S06, S08, S09, S10,
+     S11, S13, S15, S17, S18, S19, S20, S21). S03 (7 of 14 bad) and S14 (6 of 14 bad) were excluded under E-3 E3.2; S12 was excluded
+     under plan v3 2.3 (3 trials in a class after cleaning). S07 and S16 were processed and decoded.
+E6.2 Label-free diagnosis (S01, S02, S07, S03): PREP's correlation criterion flags 9-14 of the 14 Emotiv channels in every recording
+     checked, also under a plain average reference; in the robust-reference iterations the flagged set grows until fewer than 2 channels
+     remain. The high-frequency-noise criterion is not the cause (it flagged 1 channel once), although the headset strongly attenuates
+     power above about 45 Hz. The correlation criterion (designed for dense montages) is therefore not usable on this 14-channel montage.
+E6.3 Decision (taken by the author on the principle that the same rules must apply to every dataset): no dataset-specific change of the
+     preprocessing. A recording for which the pre-registered robust reference cannot be computed is EXCLUDED, exactly as recordings above
+     the bad-channel limit are excluded (E-3 E3.2). This rule applies to all units; no Aguilera or KaraOne recording was affected.
+     FEIS therefore enters the analysis with N = 2 (S07, S16). No FEIS-specific sensitivity analysis is run (it would itself be a
+     FEIS-only rule). FEIS's weight in the combined test is sqrt(2); this is reported as a limitation.
+E6.4 Disclosure. S07 and S16 were decoded and their log lines seen before this erratum. The decision in E6.3 follows from the
+     same-rules principle and was not chosen on the basis of those results.
+E6.5 Implementation: one place in the run script (robust-reference failure recorded as exclusion instead of a crash); the patch prints
+     the script's SHA-256 before and after.

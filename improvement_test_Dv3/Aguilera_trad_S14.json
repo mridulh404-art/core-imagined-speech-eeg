@@ -1,0 +1,1 @@
+{"dataset": "Aguilera", "unit": "trad S14", "part": "S14", "chance": 0.25, "N_pool": 13, "CORE v2": 0.3, "XS": 0.1, "WV": 0.25, "WV+XS": 0.075, "PCA": 0.375, "PCA+XS": 0.175, "PCA+WV": 0.375, "PCA+WV+XS": 0.225, "noCR": 0.15, "ref_noCR": 0.15}

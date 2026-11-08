@@ -1,0 +1,912 @@
+2026-10-27 22:43:39  plans verified: plan v3, erratum E-1, erratum E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de)
+2026-10-27 22:43:39  === trad S01 preprocessing ===
+2026-10-27 22:43:40  trad S01 FAILED: median EEG SD 14730333.09 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 14730333.09 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:40  === trad S02 preprocessing ===
+2026-10-27 22:43:40  trad S02 FAILED: median EEG SD 13319337.23 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 13319337.23 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:40  === trad S03 preprocessing ===
+2026-10-27 22:43:40  trad S03 FAILED: median EEG SD 15163803.90 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 15163803.90 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:40  === trad S04 preprocessing ===
+2026-10-27 22:43:41  trad S04 FAILED: median EEG SD 11897582.58 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 11897582.58 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:41  === trad S05 preprocessing ===
+2026-10-27 22:43:41  trad S05 FAILED: median EEG SD 11431259.38 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 11431259.38 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:41  === trad S06 preprocessing ===
+2026-10-27 22:43:41  trad S06 FAILED: median EEG SD 11764192.53 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 11764192.53 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:41  === trad S07 preprocessing ===
+2026-10-27 22:43:42  trad S07 FAILED: median EEG SD 10609419.17 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 10609419.17 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:42  === trad S08 preprocessing ===
+2026-10-27 22:43:42  trad S08 FAILED: median EEG SD 11075758.67 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 11075758.67 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:42  === trad S09 preprocessing ===
+2026-10-27 22:43:42  trad S09 FAILED: median EEG SD 14449236.24 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 14449236.24 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:42  === trad S10 preprocessing ===
+2026-10-27 22:43:42  trad S10 FAILED: median EEG SD 12254797.98 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 12254797.98 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:42  === trad S11 preprocessing ===
+2026-10-27 22:43:43  trad S11 FAILED: median EEG SD 15393706.23 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 15393706.23 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:43  === trad S12 preprocessing ===
+2026-10-27 22:43:43  trad S12 FAILED: median EEG SD 9491748.75 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 9491748.75 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:43  === trad S13 preprocessing ===
+2026-10-27 22:43:43  trad S13 FAILED: median EEG SD 8158843.11 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 8158843.11 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:43  === trad S14 preprocessing ===
+2026-10-27 22:43:43  trad S14 FAILED: median EEG SD 13710612.12 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 13710612.12 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:43  === trad S15 preprocessing ===
+2026-10-27 22:43:44  trad S15 FAILED: median EEG SD 9023461.44 uV (1 Hz high-passed) - units not as planned
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 445, in preprocess
+    raise RuntimeError("median EEG SD %.2f uV (1 Hz high-passed) - units not as planned" % sd)
+RuntimeError: median EEG SD 9023461.44 uV (1 Hz high-passed) - units not as planned
+
+2026-10-27 22:43:44  === gam S01 preprocessing ===
+2026-10-27 22:43:47  gam S01: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': "unit header ['']; median 10 s SD 47.8 -> microvolts", 'said': {'ok': 120}} | 12.0 min at 500 Hz -> 250 Hz | median SD 43.2 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 2.4, 100: 1.1, 120: 1.2} -> notch [60.0] | RANSAC off
+2026-10-27 22:44:06  gam S01 FAILED: 8 of 24 channels bad (['F3', 'F4', 'F7', 'F8', 'Fp2', 'M2', 'T7', 'T8']) - needs a decision
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 629, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 469, in preprocess
+    raise RuntimeError("%d of %d channels bad (%s) - needs a decision" % (len(bad), len(names), bad))
+RuntimeError: 8 of 24 channels bad (['F3', 'F4', 'F7', 'F8', 'Fp2', 'M2', 'T7', 'T8']) - needs a decision
+
+2026-10-27 22:44:07  === gam S02 preprocessing ===
+2026-10-27 22:44:08  gam S02: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': "unit header ['']; median 10 s SD 51.5 -> microvolts", 'said': {'ok': 120}} | 11.9 min at 500 Hz -> 250 Hz | median SD 45.7 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.4, 100: 1.0, 120: 1.1} -> notch none | RANSAC off
+2026-10-27 22:44:57  gam S02 prep: bad channels ['T7'] | ICA 22 comps (expected 22, rank 23, gap 22), 59 iterations, converged True, samples/comp^2 118 | eye ICs [5] | autoreject removed 3 of 120 | min kept per class 29 -> included | virtual-site interpolated none [0.8 min]
+2026-10-27 22:44:58  gam S02: 117 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-27 22:47:28  gam S02 primary: CORE 0.232 (p 0.6683) | after vEOG regression 0.225 (p 0.6973) | sham 0.293 | MDM 0.267 | LR_cov 0.193 | vEOG22 0.273 (p 0.2927) [2.5 min]
+2026-10-27 22:47:28  gam S02: no 'No word' trials - sensitivity identical to primary
+2026-10-27 22:47:28  gam S02 saved [2.5 min]
+2026-10-27 22:47:28  === gam S03 preprocessing ===
+2026-10-27 22:47:30  gam S03: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': "unit header ['']; median 10 s SD 64.3 -> microvolts", 'said': {'ok': 119, 'early': 1}} | 11.9 min at 500 Hz -> 250 Hz | median SD 50.9 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 1.3, 100: 1.1, 120: 1.3} -> notch none | RANSAC off
+2026-10-27 22:48:24  gam S03 prep: bad channels ['F7', 'M2', 'P4', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 23), 49 iterations, converged True, samples/comp^2 154 | eye ICs [0] | autoreject removed 14 of 120 | min kept per class 26 -> included | virtual-site interpolated ['F7'] [0.9 min]
+2026-10-27 22:48:24  gam S03: 105 kept trials, excluded as incorrect/early 1, 'No word' kept 0
+2026-10-27 22:49:04  plans verified: plan v3, erratum E-1, erratum E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de)
+2026-10-27 22:49:04  === kara S01 preprocessing ===
+2026-10-27 22:49:58  kara S01: {'n_trials': 165, 'cnt': 'Acquisition 232 Data.cnt'} | 41.3 min at 1000 Hz -> 250 Hz | median SD 11.9 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 3.1, 100: 1.2, 120: 1.2} -> notch [60.0] | RANSAC on
+2026-10-27 23:10:45  kara S01 prep: bad channels ['C3', 'C5', 'F8', 'FC5', 'FC6', 'FP1', 'FP2', 'FPZ', 'FT7', 'FT8'] | ICA 51 comps (expected 51, rank 56, gap 56), 154 iterations, converged True, samples/comp^2 82 | eye ICs [0, 5, 8, 28] | autoreject removed 1 of 165 | min kept per class 14 -> included | virtual-site interpolated ['F8', 'FP1', 'FP2'] [21.7 min]
+2026-10-27 23:16:31  kara S01 primary: CORE 0.121 (p 0.1229) | after vEOG regression 0.091 (p 0.5285) | sham 0.109 | MDM 0.133 | LR_cov 0.158 | vEOG22 0.115 (p 0.1988) | rEOG22 0.167 (p 0.0040) [5.7 min]
+2026-10-27 23:21:54  kara S01 contiguous folds (sensitivity): CORE 0.119 (p 0.2198) | after vEOG regression 0.101 (p 0.3826) | sham 0.097 | MDM 0.115 | LR_cov 0.113 | vEOG22 0.052 (p 0.6913) | rEOG22 0.102 (p 0.1199) [5.4 min]
+2026-10-27 23:21:54  kara S01 saved [11.1 min]
+2026-10-27 23:21:54  === kara S02 preprocessing ===
+2026-10-27 23:22:36  kara S02: {'n_trials': 131, 'cnt': 'Acquisition 261 Data.cnt'} | 38.9 min at 1000 Hz -> 250 Hz | median SD 87.9 uV | mains ratio 50/60/100/120 {50: 4.0, 60: 56.5, 100: 1.1, 120: 1.6} -> notch [60.0] | RANSAC on
+2026-10-27 23:42:24  kara S02 prep: bad channels ['FP1', 'FP2', 'FPZ', 'T8'] | ICA 57 comps (expected 57, rank 61, gap 59), 174 iterations, converged True, samples/comp^2 50 | eye ICs [0, 3, 24, 47] | autoreject removed 3 of 131 | min kept per class 11 -> included | virtual-site interpolated ['FP1', 'FP2'] [20.5 min]
+2026-10-27 23:47:08  kara S02 primary: CORE 0.094 (p 0.4665) | after vEOG regression 0.109 (p 0.2627) | sham 0.067 | MDM 0.094 | LR_cov 0.145 | vEOG22 0.094 (p 0.4396) | rEOG22 0.194 (p 0.0040) [4.7 min]
+2026-10-27 23:52:33  kara S02 contiguous folds (sensitivity): CORE 0.103 (p 0.3497) | after vEOG regression 0.118 (p 0.1049) | sham 0.127 | MDM 0.075 | LR_cov 0.038 | vEOG22 0.077 (p 0.4246) | rEOG22 0.161 (p 0.1029) [5.4 min]
+2026-10-27 23:52:33  kara S02 saved [10.1 min]
+2026-10-27 23:52:33  === kara S03 preprocessing ===
+2026-10-27 23:53:00  kara S03: {'n_trials': 132, 'cnt': 'Acquisition 263 Data.cnt'} | 31.7 min at 1000 Hz -> 250 Hz | median SD 107.7 uV | mains ratio 50/60/100/120 {50: 41.5, 60: 135.9, 100: 1.2, 120: 17.3} -> notch [60.0, 120.0] | RANSAC on
+2026-10-28 00:09:34  kara S03 prep: bad channels none | ICA 61 comps (expected 61, rank 61, gap 61), 125 iterations, converged True, samples/comp^2 46 | eye ICs [0] | autoreject removed 4 of 132 | min kept per class 11 -> included | virtual-site interpolated none [17.0 min]
+2026-10-28 00:14:21  kara S03 primary: CORE 0.200 (p 0.0010) | after vEOG regression 0.182 (p 0.0040) | sham 0.133 | MDM 0.206 | LR_cov 0.212 | vEOG22 0.148 (p 0.0330) | rEOG22 0.179 (p 0.0060) [4.7 min]
+2026-10-28 00:19:05  kara S03 contiguous folds (sensitivity): CORE 0.090 (p 0.6064) | after vEOG regression 0.136 (p 0.1259) | sham 0.136 | MDM 0.143 | LR_cov 0.104 | vEOG22 0.135 (p 0.1838) | rEOG22 0.160 (p 0.1009) [4.7 min]
+2026-10-28 00:19:05  kara S03 saved [9.5 min]
+2026-10-28 00:19:05  === kara S04 preprocessing ===
+2026-10-28 00:19:37  kara S04: {'n_trials': 132, 'cnt': 'Acquisition 284 Data.cnt'} | 34.4 min at 1000 Hz -> 250 Hz | median SD 8.9 uV | mains ratio 50/60/100/120 {50: 1.4, 60: 178.8, 100: 1.0, 120: 1.1} -> notch [60.0] | RANSAC on
+2026-10-28 00:35:18  kara S04 prep: bad channels ['FT8', 'T7', 'T8'] | ICA 58 comps (expected 58, rank 61, gap 60), 144 iterations, converged True, samples/comp^2 52 | eye ICs [0, 29, 50] | autoreject removed 1 of 132 | min kept per class 11 -> included | virtual-site interpolated none [16.2 min]
+2026-10-28 00:39:49  kara S04 primary: CORE 0.100 (p 0.3986) | after vEOG regression 0.100 (p 0.3397) | sham 0.139 | MDM 0.109 | LR_cov 0.170 | vEOG22 0.170 (p 0.0060) | rEOG22 0.297 (p 0.0010) [4.4 min]
+2026-10-28 00:44:37  kara S04 contiguous folds (sensitivity): CORE 0.102 (p 0.6144) | after vEOG regression 0.073 (p 0.8122) | sham 0.087 | MDM 0.116 | LR_cov 0.084 | vEOG22 0.102 (p 0.2877) | rEOG22 0.173 (p 0.0030) [4.8 min]
+2026-10-28 00:44:37  kara S04 saved [9.3 min]
+2026-10-28 00:44:37  === kara S05 preprocessing ===
+2026-10-28 00:45:27  kara S05: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 39.4 min at 1000 Hz -> 250 Hz | median SD 23.6 uV | mains ratio 50/60/100/120 {50: 0.9, 60: 15.1, 100: 1.3, 120: 0.9} -> notch [60.0] | RANSAC on
+2026-10-28 01:03:36  kara S05 prep: bad channels ['FT7', 'FT8', 'T7', 'T8'] | ICA 57 comps (expected 57, rank 59, gap 60), 129 iterations, converged True, samples/comp^2 53 | eye ICs [0, 27, 39] | autoreject removed 1 of 132 | min kept per class 11 -> included | virtual-site interpolated none [19.0 min]
+2026-10-28 01:08:16  kara S05 primary: CORE 0.100 (p 0.3676) | after vEOG regression 0.115 (p 0.2038) | sham 0.067 | MDM 0.155 | LR_cov 0.100 | vEOG22 0.115 (p 0.1808) | rEOG22 0.227 (p 0.0010) [4.6 min]
+2026-10-28 01:13:26  kara S05 contiguous folds (sensitivity): CORE 0.080 (p 0.5834) | after vEOG regression 0.092 (p 0.4525) | sham 0.106 | MDM 0.097 | LR_cov 0.098 | vEOG22 0.142 (p 0.0500) | rEOG22 0.138 (p 0.1988) [5.2 min]
+2026-10-28 01:13:26  kara S05 saved [9.8 min]
+2026-10-28 01:13:26  === kara S06 preprocessing ===
+2026-10-28 01:14:01  kara S06: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 34.8 min at 1000 Hz -> 250 Hz | median SD 131.1 uV | mains ratio 50/60/100/120 {50: 2.1, 60: 42.8, 100: 0.7, 120: 24.9} -> notch [60.0, 120.0] | RANSAC on
+2026-10-28 01:30:01  kara S06 prep: bad channels ['T8'] | ICA 60 comps (expected 60, rank 61, gap 60), 144 iterations, converged True, samples/comp^2 45 | eye ICs [0, 16, 32, 33] | autoreject removed 0 of 132 | min kept per class 12 -> included | virtual-site interpolated none [16.6 min]
+2026-10-28 01:34:42  kara S06 primary: CORE 0.155 (p 0.0220) | after vEOG regression 0.164 (p 0.0160) | sham 0.161 | MDM 0.142 | LR_cov 0.121 | vEOG22 0.176 (p 0.0030) | rEOG22 0.136 (p 0.0480) [4.6 min]
+2026-10-28 01:39:19  kara S06 contiguous folds (sensitivity): CORE 0.182 (p 0.0330) | after vEOG regression 0.132 (p 0.0919) | sham 0.209 | MDM 0.178 | LR_cov 0.125 | vEOG22 0.142 (p 0.1469) | rEOG22 0.085 (p 0.8541) [4.6 min]
+2026-10-28 01:39:19  kara S06 saved [9.3 min]
+2026-10-28 01:39:19  === kara S07 preprocessing ===
+2026-10-28 01:39:47  kara S07: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 34.2 min at 1000 Hz -> 250 Hz | median SD 104.3 uV | mains ratio 50/60/100/120 {50: 1.9, 60: 95.8, 100: 0.9, 120: 29.0} -> notch [60.0, 120.0] | RANSAC on
+2026-10-28 01:57:18  kara S07 prep: bad channels ['CB1', 'CB2', 'CPZ', 'O1', 'OZ'] | ICA 56 comps (expected 56, rank 61, gap 59), 178 iterations, converged True, samples/comp^2 52 | eye ICs [0, 1, 41] | autoreject removed 0 of 132 | min kept per class 12 -> included | virtual-site interpolated none [18.0 min]
+2026-10-28 02:02:52  kara S07 primary: CORE 0.103 (p 0.3526) | after vEOG regression 0.103 (p 0.3177) | sham 0.124 | MDM 0.148 | LR_cov 0.167 | vEOG22 0.297 (p 0.0010) | rEOG22 0.327 (p 0.0010) [5.5 min]
+2026-10-28 02:09:22  kara S07 contiguous folds (sensitivity): CORE 0.068 (p 0.7353) | after vEOG regression 0.132 (p 0.0969) | sham 0.100 | MDM 0.191 | LR_cov 0.116 | vEOG22 0.288 (p 0.0010) | rEOG22 0.264 (p 0.0010) [6.5 min]
+2026-10-28 02:09:22  kara S07 saved [12.1 min]
+2026-10-28 02:09:22  === kara S08 preprocessing ===
+2026-10-28 02:09:42  kara S08: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 32.8 min at 1000 Hz -> 250 Hz | median SD 83.4 uV | mains ratio 50/60/100/120 {50: 0.7, 60: 59.5, 100: 8.6, 120: 13.9} -> notch [60.0, 120.0] | RANSAC on
+2026-10-28 02:24:46  kara S08 prep: bad channels ['F5', 'T8'] | ICA 59 comps (expected 59, rank 60, gap 60), 149 iterations, converged True, samples/comp^2 47 | eye ICs [0, 58] | autoreject removed 2 of 132 | min kept per class 11 -> included | virtual-site interpolated none [15.4 min]
+2026-10-28 02:30:57  kara S08 primary: CORE 0.209 (p 0.0010) | after vEOG regression 0.161 (p 0.0170) | sham 0.164 | MDM 0.182 | LR_cov 0.218 | vEOG22 0.218 (p 0.0010) | rEOG22 0.242 (p 0.0010) [6.1 min]
+2026-10-28 02:37:28  kara S08 contiguous folds (sensitivity): CORE 0.201 (p 0.0130) | after vEOG regression 0.124 (p 0.1528) | sham 0.070 | MDM 0.096 | LR_cov 0.105 | vEOG22 0.172 (p 0.0849) | rEOG22 0.153 (p 0.3117) [6.5 min]
+2026-10-28 02:37:28  kara S08 saved [12.7 min]
+2026-10-28 02:37:28  === kara S09 preprocessing ===
+2026-10-28 02:37:47  kara S09: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 34.3 min at 1000 Hz -> 250 Hz | median SD 8.4 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 10.7, 100: 1.1, 120: 1.1} -> notch [60.0] | RANSAC on
+2026-10-28 02:50:47  kara S09 prep: bad channels ['FP2', 'FT7', 'T7'] | ICA 58 comps (expected 58, rank 60, gap 60), 123 iterations, converged True, samples/comp^2 43 | eye ICs [0] | autoreject removed 6 of 132 | min kept per class 10 -> included | virtual-site interpolated ['FP2'] [13.3 min]
+2026-10-28 02:56:40  kara S09 primary: CORE 0.124 (p 0.1089) | after vEOG regression 0.073 (p 0.7193) | sham 0.115 | MDM 0.130 | LR_cov 0.127 | vEOG22 0.079 (p 0.6474) | rEOG22 0.170 (p 0.0050) [5.8 min]
+2026-10-28 03:02:53  kara S09 contiguous folds (sensitivity): CORE 0.124 (p 0.2567) | after vEOG regression 0.137 (p 0.1758) | sham 0.111 | MDM 0.057 | LR_cov 0.130 | vEOG22 0.075 (p 0.3137) | rEOG22 0.136 (p 0.1149) [6.2 min]
+2026-10-28 03:02:53  kara S09 saved [12.1 min]
+2026-10-28 03:02:53  === kara S10 preprocessing ===
+2026-10-28 03:03:14  kara S10: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 34.9 min at 1000 Hz -> 250 Hz | median SD 5.7 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 3.6, 100: 1.2, 120: 1.0} -> notch [60.0] | RANSAC on
+2026-10-28 03:17:33  kara S10 prep: bad channels ['CB1', 'CB2'] | ICA 59 comps (expected 59, rank 61, gap 60), 140 iterations, converged True, samples/comp^2 47 | eye ICs [0, 1, 18, 50] | autoreject removed 3 of 132 | min kept per class 10 -> included | virtual-site interpolated none [14.7 min]
+2026-10-28 03:23:53  kara S10 primary: CORE 0.085 (p 0.5774) | after vEOG regression 0.094 (p 0.4585) | sham 0.100 | MDM 0.121 | LR_cov 0.118 | vEOG22 0.179 (p 0.0030) | rEOG22 0.170 (p 0.0050) [6.3 min]
+2026-10-28 03:30:21  kara S10 contiguous folds (sensitivity): CORE 0.084 (p 0.6144) | after vEOG regression 0.103 (p 0.4815) | sham 0.096 | MDM 0.171 | LR_cov 0.124 | vEOG22 0.091 (p 0.3836) | rEOG22 0.100 (p 0.2707) [6.5 min]
+2026-10-28 03:30:21  kara S10 saved [12.8 min]
+2026-10-28 03:30:21  === kara S11 preprocessing ===
+2026-10-28 03:30:51  kara S11: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 40.0 min at 1000 Hz -> 250 Hz | median SD 9.9 uV | mains ratio 50/60/100/120 {50: 1.3, 60: 4.6, 100: 1.0, 120: 0.8} -> notch [60.0] | RANSAC on
+2026-10-28 03:47:51  kara S11 prep: bad channels ['CB2', 'FP1', 'FP2', 'FPZ', 'T8'] | ICA 56 comps (expected 56, rank 58, gap 59), 183 iterations, converged True, samples/comp^2 55 | eye ICs [0, 3, 26] | autoreject removed 0 of 132 | min kept per class 12 -> included | virtual-site interpolated ['FP1', 'FP2'] [17.5 min]
+2026-10-28 03:54:05  kara S11 primary: CORE 0.121 (p 0.1469) | after vEOG regression 0.148 (p 0.0420) | sham 0.112 | MDM 0.127 | LR_cov 0.221 | vEOG22 0.197 (p 0.0030) | rEOG22 0.158 (p 0.0170) [6.2 min]
+2026-10-28 04:00:34  kara S11 contiguous folds (sensitivity): CORE 0.076 (p 0.7293) | after vEOG regression 0.105 (p 0.2977) | sham 0.085 | MDM 0.139 | LR_cov 0.102 | vEOG22 0.050 (p 0.6184) | rEOG22 0.068 (p 0.3926) [6.5 min]
+2026-10-28 04:00:34  kara S11 saved [12.7 min]
+2026-10-28 04:00:34  === kara S12 preprocessing ===
+2026-10-28 04:00:55  kara S12: {'n_trials': 132, 'cnt': 'Acquisition 283 Data.cnt'} | 35.6 min at 1000 Hz -> 250 Hz | median SD 66.1 uV | mains ratio 50/60/100/120 {50: 1.7, 60: 1.9, 100: 1.1, 120: 1.3} -> notch none | RANSAC on
+2026-10-28 04:13:10  kara S12 prep: bad channels ['AF3', 'AF4', 'C6', 'F5', 'F6', 'F7', 'FC6', 'FP1', 'FP2', 'FPZ', 'T7'] | ICA 50 comps (expected 50, rank 58, gap 56), 105 iterations, converged True, samples/comp^2 57 | eye ICs [0, 1] | autoreject removed 5 of 132 | min kept per class 10 -> included | virtual-site interpolated ['F7', 'FP1', 'FP2'] [12.6 min]
+2026-10-28 04:19:08  kara S12 primary: CORE 0.109 (p 0.2697) | after vEOG regression 0.136 (p 0.0779) | sham 0.058 | MDM 0.130 | LR_cov 0.215 | vEOG22 0.121 (p 0.1548) | rEOG22 0.142 (p 0.0470) [5.9 min]
+2026-10-28 04:25:19  kara S12 contiguous folds (sensitivity): CORE 0.114 (p 0.1588) | after vEOG regression 0.091 (p 0.5145) | sham 0.167 | MDM 0.082 | LR_cov 0.157 | vEOG22 0.101 (p 0.1109) | rEOG22 0.141 (p 0.1199) [6.2 min]
+2026-10-28 04:25:19  kara S12 saved [12.1 min]
+2026-10-28 04:25:19  === kara S13 preprocessing ===
+2026-10-28 04:25:37  kara S13: {'n_trials': 132, 'cnt': 'Acquisition 01 Data.cnt'} | 34.5 min at 1000 Hz -> 250 Hz | median SD 16.6 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 37.9, 100: 1.2, 120: 1.3} -> notch [60.0] | RANSAC on
+2026-10-28 04:41:33  kara S13 prep: bad channels ['F6', 'FC5', 'FT7', 'T7'] | ICA 57 comps (expected 57, rank 57, gap 60), 178 iterations, converged True, samples/comp^2 52 | eye ICs [0, 1] | autoreject removed 0 of 132 | min kept per class 12 -> included | virtual-site interpolated none [16.2 min]
+2026-10-28 04:48:02  kara S13 primary: CORE 0.139 (p 0.0539) | after vEOG regression 0.118 (p 0.1668) | sham 0.115 | MDM 0.139 | LR_cov 0.191 | vEOG22 0.218 (p 0.0010) | rEOG22 0.236 (p 0.0010) [6.4 min]
+2026-10-28 04:54:51  kara S13 contiguous folds (sensitivity): CORE 0.139 (p 0.0559) | after vEOG regression 0.101 (p 0.1988) | sham 0.065 | MDM 0.146 | LR_cov 0.106 | vEOG22 0.128 (p 0.2188) | rEOG22 0.195 (p 0.0090) [6.8 min]
+2026-10-28 04:54:51  kara S13 saved [13.3 min]
+2026-10-28 04:54:51  === kara S14 preprocessing ===
+2026-10-28 04:55:21  kara S14: {'n_trials': 165, 'cnt': 'EEG_SPEECH_TEST_20140530.cnt'} | 46.0 min at 1000 Hz -> 250 Hz | median SD 17.4 uV | mains ratio 50/60/100/120 {50: 1.4, 60: 45.0, 100: 1.4, 120: 10.8} -> notch [60.0, 120.0] | RANSAC on
+2026-10-28 05:15:43  kara S14 prep: bad channels ['O2', 'PO7', 'T7', 'TP7'] | ICA 57 comps (expected 57, rank 60, gap 59), 124 iterations, converged True, samples/comp^2 67 | eye ICs [1] | autoreject removed 0 of 165 | min kept per class 15 -> included | virtual-site interpolated none [20.9 min]
+2026-10-28 05:22:10  kara S14 primary: CORE 0.194 (p 0.0010) | after vEOG regression 0.127 (p 0.1169) | sham 0.170 | MDM 0.145 | LR_cov 0.170 | vEOG22 0.291 (p 0.0010) | rEOG22 0.212 (p 0.0010) [6.4 min]
+2026-10-28 05:29:02  kara S14 contiguous folds (sensitivity): CORE 0.147 (p 0.1558) | after vEOG regression 0.152 (p 0.0200) | sham 0.090 | MDM 0.137 | LR_cov 0.127 | vEOG22 0.193 (p 0.0210) | rEOG22 0.150 (p 0.0430) [6.9 min]
+2026-10-28 05:29:02  kara S14 saved [13.3 min]
+2026-10-28 05:29:02  TIER 2 STAGE 1 DONE: {'kara': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]}
+2026-10-28 09:38:15  stage 2 start: versions {'torch': '2.13.0', 'braindecode': '1.8.1', 'skorch': '1.4.0'}, threads 8
+2026-10-28 10:21:25  kara S01 EEGNet: 0.101 (folds [0.061 0.115 0.127 0.091 0.109]) [43.2 min]
+2026-10-28 10:33:06  kara S01 ShallowConvNet: 0.104 (folds [0.121 0.067 0.097 0.139 0.097]) [54.9 min]
+2026-10-28 10:56:32  kara S02 EEGNet: 0.074 (folds [0.115 0.058 0.064 0.064 0.07 ]) [23.4 min]
+2026-10-28 11:05:18  kara S02 ShallowConvNet: 0.088 (folds [0.112 0.07  0.088 0.082 0.088]) [32.2 min]
+2026-10-28 11:29:34  kara S03 EEGNet: 0.096 (folds [0.106 0.109 0.073 0.112 0.082]) [24.3 min]
+2026-10-28 11:38:17  kara S03 ShallowConvNet: 0.101 (folds [0.124 0.118 0.07  0.097 0.094]) [33.0 min]
+2026-10-28 12:22:33  kara S04 EEGNet: 0.138 (folds [0.094 0.185 0.121 0.145 0.142]) [44.3 min]
+2026-10-28 12:32:16  kara S04 ShallowConvNet: 0.089 (folds [0.045 0.076 0.07  0.13  0.124]) [54.0 min]
+2026-10-28 13:24:54  kara S05 EEGNet: 0.121 (folds [0.094 0.167 0.103 0.106 0.136]) [52.6 min]
+2026-10-28 13:43:16  kara S05 ShallowConvNet: 0.075 (folds [0.106 0.036 0.1   0.052 0.079]) [71.0 min]
+2026-10-28 14:39:23  kara S06 EEGNet: 0.108 (folds [0.127 0.073 0.109 0.142 0.091]) [56.1 min]
+2026-10-28 14:58:08  kara S06 ShallowConvNet: 0.098 (folds [0.036 0.136 0.097 0.136 0.082]) [74.9 min]
+2026-10-28 20:35:54  stage 2 start: versions {'torch': '2.13.0', 'braindecode': '1.8.1', 'skorch': '1.4.0'}, threads 8
+2026-10-28 21:17:07  kara S07 EEGNet: 0.098 (folds [0.088 0.061 0.088 0.115 0.136]) [41.2 min]
+2026-10-28 21:32:48  kara S07 ShallowConvNet: 0.109 (folds [0.115 0.136 0.07  0.103 0.121]) [56.9 min]
+2026-10-28 22:14:51  kara S08 EEGNet: 0.106 (folds [0.142 0.094 0.079 0.121 0.094]) [42.1 min]
+2026-10-28 22:31:12  kara S08 ShallowConvNet: 0.128 (folds [0.142 0.173 0.121 0.1   0.106]) [58.4 min]
+2026-10-28 23:16:03  kara S09 EEGNet: 0.104 (folds [0.097 0.097 0.124 0.097 0.106]) [44.9 min]
+2026-10-28 23:28:28  kara S09 ShallowConvNet: 0.087 (folds [0.076 0.085 0.088 0.094 0.091]) [57.3 min]
+2026-10-29 00:13:19  kara S10 EEGNet: 0.108 (folds [0.142 0.039 0.173 0.07  0.115]) [44.9 min]
+2026-10-29 00:25:00  kara S10 ShallowConvNet: 0.100 (folds [0.079 0.067 0.197 0.13  0.027]) [56.5 min]
+2026-10-29 00:54:51  kara S11 EEGNet: 0.088 (folds [0.076 0.106 0.042 0.097 0.118]) [29.9 min]
+2026-10-29 01:07:12  kara S11 ShallowConvNet: 0.081 (folds [0.033 0.115 0.033 0.121 0.103]) [42.2 min]
+2026-10-29 01:40:41  kara S12 EEGNet: 0.084 (folds [0.106 0.058 0.064 0.085 0.109]) [33.5 min]
+2026-10-29 01:50:20  kara S12 ShallowConvNet: 0.107 (folds [0.106 0.088 0.13  0.118 0.091]) [43.1 min]
+2026-10-29 02:37:39  kara S13 EEGNet: 0.104 (folds [0.085 0.103 0.133 0.091 0.109]) [47.3 min]
+2026-10-29 02:50:58  kara S13 ShallowConvNet: 0.102 (folds [0.124 0.055 0.103 0.058 0.17 ]) [60.6 min]
+2026-10-29 03:37:33  kara S14 EEGNet: 0.095 (folds [0.073 0.097 0.103 0.103 0.097]) [46.6 min]
+2026-10-29 03:50:47  kara S14 ShallowConvNet: 0.145 (folds [0.139 0.188 0.115 0.164 0.121]) [59.8 min]
+2026-10-29 03:50:48  TIER 2 STAGE 2 pass finished for ['kara']
+2026-10-29 12:08:07  plans verified: plan v3, E-1, E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de), E-3 (sha256 6f3dc04c15099561c42e6651d0280f2ae67c960a7abb46302fe115b6eaaeaa6f)
+2026-10-29 12:08:07  === trad S01 preprocessing ===
+2026-10-29 12:08:08  trad S01: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.3 min at 500 Hz -> 250 Hz | median SD 14.7 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.9, 100: 1.2, 120: 1.4} -> notch none | RANSAC off
+2026-10-29 12:08:33  trad S01 prep: bad channels ['C3', 'F7', 'Fp1', 'Fp2', 'P7', 'T7'] | ICA 17 comps (expected 17, rank 23, gap 20), 49 iterations, converged True, samples/comp^2 111 | eye ICs [0] | autoreject removed 9 of 40 | min kept per class 7 -> included | virtual-site interpolated ['F7', 'Fp1', 'Fp2'] [0.4 min]
+2026-10-29 12:10:58  trad S01 primary: CORE 0.200 (p 0.7083) | after vEOG regression 0.300 (p 0.3057) | sham 0.125 | MDM 0.125 | LR_cov 0.100 | vEOG22 0.150 (p 0.8971) [2.4 min]
+2026-10-29 12:13:09  trad S01 contiguous folds (sensitivity): CORE 0.228 (p 0.5824) | after vEOG regression 0.292 (p 0.2897) | sham 0.283 | MDM 0.158 | LR_cov 0.156 | vEOG22 0.303 (p 0.2587) [2.2 min]
+2026-10-29 12:13:09  trad S01 saved [4.6 min]
+2026-10-29 12:13:09  === trad S02 preprocessing ===
+2026-10-29 12:13:10  trad S02: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 13.3 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.7, 100: 1.1, 120: 1.2} -> notch none | RANSAC off
+2026-10-29 12:13:34  trad S02 prep: bad channels ['F7', 'M1', 'T7', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 22), 53 iterations, converged True, samples/comp^2 92 | eye ICs [0, 9, 16] | autoreject removed 3 of 40 | min kept per class 8 -> included | virtual-site interpolated ['F7'] [0.4 min]
+2026-10-29 12:15:46  trad S02 primary: CORE 0.250 (p 0.5465) | after vEOG regression 0.200 (p 0.7892) | sham 0.200 | MDM 0.200 | LR_cov 0.300 | vEOG22 0.275 (p 0.4286) [2.2 min]
+2026-10-29 12:18:02  trad S02 contiguous folds (sensitivity): CORE 0.197 (p 0.3457) | after vEOG regression 0.200 (p 0.7103) | sham 0.136 | MDM 0.192 | LR_cov 0.342 | vEOG22 0.294 (p 0.1548) [2.3 min]
+2026-10-29 12:18:02  trad S02 saved [4.5 min]
+2026-10-29 12:18:02  === trad S03 preprocessing ===
+2026-10-29 12:18:03  trad S03: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 15.2 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.4, 100: 1.1, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 12:18:13  trad S03 EXCLUDED (E-3 E3.2): 9 of 24 channels bad ['C3', 'F3', 'Fp1', 'Fp2', 'M1', 'M2', 'P7', 'T7', 'T8']
+2026-10-29 12:18:13  trad S03 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 12:18:13  === trad S04 preprocessing ===
+2026-10-29 12:18:13  trad S04: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 11.9 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 2.3, 100: 1.1, 120: 1.5} -> notch [60.0] | RANSAC off
+2026-10-29 12:18:41  trad S04 prep: bad channels ['F7'] | ICA 22 comps (expected 22, rank 23, gap 23), 78 iterations, converged True, samples/comp^2 63 | eye ICs [1, 2, 3, 4, 19] | autoreject removed 1 of 40 | min kept per class 9 -> included | virtual-site interpolated ['F7'] [0.5 min]
+2026-10-29 12:21:08  trad S04 primary: CORE 0.175 (p 0.8531) | after vEOG regression 0.300 (p 0.3117) | sham 0.125 | MDM 0.200 | LR_cov 0.150 | vEOG22 0.200 (p 0.7672) [2.4 min]
+2026-10-29 12:23:34  trad S04 contiguous folds (sensitivity): CORE 0.232 (p 0.5355) | after vEOG regression 0.268 (p 0.3826) | sham 0.194 | MDM 0.139 | LR_cov 0.197 | vEOG22 0.246 (p 0.4815) [2.4 min]
+2026-10-29 12:23:34  trad S04 saved [4.9 min]
+2026-10-29 12:23:34  === trad S05 preprocessing ===
+2026-10-29 12:23:36  trad S05: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 11.4 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 3.6, 100: 1.1, 120: 3.0} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 12:24:10  trad S05 prep: bad channels ['M1', 'T7', 'T8'] | ICA 20 comps (expected 20, rank 23, gap 23), 82 iterations, converged True, samples/comp^2 78 | eye ICs [0, 13, 18] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated none [0.6 min]
+2026-10-29 12:26:45  trad S05 primary: CORE 0.175 (p 0.8501) | after vEOG regression 0.300 (p 0.3057) | sham 0.300 | MDM 0.225 | LR_cov 0.200 | vEOG22 0.275 (p 0.4525) [2.6 min]
+2026-10-29 12:29:23  trad S05 contiguous folds (sensitivity): CORE 0.378 (p 0.0539) | after vEOG regression 0.344 (p 0.1009) | sham 0.276 | MDM 0.344 | LR_cov 0.253 | vEOG22 0.283 (p 0.3067) [2.6 min]
+2026-10-29 12:29:23  trad S05 saved [5.2 min]
+2026-10-29 12:29:23  === trad S06 preprocessing ===
+2026-10-29 12:29:24  trad S06: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 11.8 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 2.1, 100: 1.0, 120: 1.9} -> notch [60.0] | RANSAC off
+2026-10-29 12:29:54  trad S06 prep: bad channels ['T7'] | ICA 22 comps (expected 22, rank 23, gap 22), 77 iterations, converged True, samples/comp^2 63 | eye ICs [0, 1] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated none [0.5 min]
+2026-10-29 12:33:29  trad S06 primary: CORE 0.200 (p 0.7652) | after vEOG regression 0.250 (p 0.5514) | sham 0.300 | MDM 0.125 | LR_cov 0.175 | vEOG22 0.200 (p 0.8032) [3.6 min]
+2026-10-29 12:36:41  trad S06 contiguous folds (sensitivity): CORE 0.378 (p 0.0420) | after vEOG regression 0.410 (p 0.0180) | sham 0.289 | MDM 0.190 | LR_cov 0.206 | vEOG22 0.172 (p 0.7962) [3.2 min]
+2026-10-29 12:36:41  trad S06 saved [6.8 min]
+2026-10-29 12:36:41  === trad S07 preprocessing ===
+2026-10-29 12:36:43  trad S07: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 10.6 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 4.7, 100: 1.7, 120: 3.5} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 12:37:17  trad S07 prep: bad channels ['Fp1', 'Fp2'] | ICA 21 comps (expected 21, rank 23, gap 23), 80 iterations, converged True, samples/comp^2 73 | eye ICs [0, 1, 15] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [0.6 min]
+2026-10-29 12:39:40  trad S07 primary: CORE 0.275 (p 0.4386) | after vEOG regression 0.250 (p 0.5664) | sham 0.150 | MDM 0.175 | LR_cov 0.250 | vEOG22 0.300 (p 0.3297) [2.4 min]
+2026-10-29 12:42:28  trad S07 contiguous folds (sensitivity): CORE 0.324 (p 0.1888) | after vEOG regression 0.289 (p 0.2877) | sham 0.246 | MDM 0.244 | LR_cov 0.282 | vEOG22 0.181 (p 0.7732) [2.8 min]
+2026-10-29 12:42:28  trad S07 saved [5.2 min]
+2026-10-29 12:42:28  === trad S08 preprocessing ===
+2026-10-29 12:42:28  trad S08: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 11.1 uV | mains ratio 50/60/100/120 {50: 1.4, 60: 0.9, 100: 1.3, 120: 1.2} -> notch none | RANSAC off
+2026-10-29 12:42:55  trad S08 prep: bad channels ['C3', 'T7', 'T8'] | ICA 20 comps (expected 20, rank 23, gap 20), 56 iterations, converged True, samples/comp^2 72 | eye ICs [0, 4] | autoreject removed 2 of 40 | min kept per class 9 -> included | virtual-site interpolated none [0.5 min]
+2026-10-29 12:45:26  trad S08 primary: CORE 0.225 (p 0.6773) | after vEOG regression 0.300 (p 0.3037) | sham 0.225 | MDM 0.225 | LR_cov 0.275 | vEOG22 0.275 (p 0.4326) [2.5 min]
+2026-10-29 12:48:12  trad S08 contiguous folds (sensitivity): CORE 0.135 (p 0.8821) | after vEOG regression 0.235 (p 0.5664) | sham 0.147 | MDM 0.311 | LR_cov 0.394 | vEOG22 0.131 (p 0.9181) [2.8 min]
+2026-10-29 12:48:12  trad S08 saved [5.3 min]
+2026-10-29 12:48:12  === trad S09 preprocessing ===
+2026-10-29 12:48:13  trad S09: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 14.4 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.2, 100: 1.0, 120: 1.2} -> notch none | RANSAC off
+2026-10-29 12:48:49  trad S09 prep: bad channels ['Fp1', 'Fp2'] | ICA 21 comps (expected 21, rank 22, gap 22), 83 iterations, converged True, samples/comp^2 71 | eye ICs [0, 1, 2] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [0.6 min]
+2026-10-29 12:51:34  trad S09 primary: CORE 0.325 (p 0.2368) | after vEOG regression 0.200 (p 0.8172) | sham 0.200 | MDM 0.175 | LR_cov 0.125 | vEOG22 0.425 (p 0.0290) [2.8 min]
+2026-10-29 12:54:09  trad S09 contiguous folds (sensitivity): CORE 0.333 (p 0.1508) | after vEOG regression 0.401 (p 0.0290) | sham 0.347 | MDM 0.186 | LR_cov 0.200 | vEOG22 0.297 (p 0.2607) [2.6 min]
+2026-10-29 12:54:09  trad S09 saved [5.3 min]
+2026-10-29 12:54:09  === trad S10 preprocessing ===
+2026-10-29 12:54:11  trad S10: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 12.3 uV | mains ratio 50/60/100/120 {50: 1.3, 60: 7.3, 100: 1.0, 120: 2.7} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 12:54:41  trad S10 prep: bad channels ['C3', 'C4', 'T7'] | ICA 20 comps (expected 20, rank 23, gap 20), 58 iterations, converged True, samples/comp^2 78 | eye ICs [0, 1, 19] | autoreject removed 2 of 40 | min kept per class 9 -> included | virtual-site interpolated none [0.5 min]
+2026-10-29 12:57:36  trad S10 primary: CORE 0.125 (p 0.9451) | after vEOG regression 0.125 (p 0.9730) | sham 0.150 | MDM 0.175 | LR_cov 0.325 | vEOG22 0.175 (p 0.8332) [2.9 min]
+2026-10-29 13:00:03  trad S10 contiguous folds (sensitivity): CORE 0.194 (p 0.8631) | after vEOG regression 0.228 (p 0.6204) | sham 0.244 | MDM 0.183 | LR_cov 0.242 | vEOG22 0.206 (p 0.6923) [2.5 min]
+2026-10-29 13:00:03  trad S10 saved [5.4 min]
+2026-10-29 13:00:03  === trad S11 preprocessing ===
+2026-10-29 13:00:04  trad S11: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.3 min at 500 Hz -> 250 Hz | median SD 15.4 uV | mains ratio 50/60/100/120 {50: 0.9, 60: 27.3, 100: 1.0, 120: 26.1} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:00:36  trad S11 prep: bad channels ['F7', 'F8', 'Fp1', 'Fp2'] | ICA 19 comps (expected 19, rank 23, gap 22), 50 iterations, converged True, samples/comp^2 85 | eye ICs [0, 2] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated ['F8', 'F7', 'Fp1', 'Fp2'] [0.5 min]
+2026-10-29 13:03:06  trad S11 primary: CORE 0.100 (p 0.9910) | after vEOG regression 0.200 (p 0.7982) | sham 0.250 | MDM 0.200 | LR_cov 0.175 | vEOG22 0.350 (p 0.1568) [2.5 min]
+2026-10-29 13:05:54  trad S11 contiguous folds (sensitivity): CORE 0.067 (p 0.9920) | after vEOG regression 0.287 (p 0.3027) | sham 0.087 | MDM 0.164 | LR_cov 0.228 | vEOG22 0.229 (p 0.5385) [2.8 min]
+2026-10-29 13:05:54  trad S11 saved [5.3 min]
+2026-10-29 13:05:54  === trad S12 preprocessing ===
+2026-10-29 13:05:55  trad S12: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 9.5 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 8.4, 100: 1.6, 120: 6.2} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:06:28  trad S12 prep: bad channels ['Fp1', 'Fp2', 'T7'] | ICA 20 comps (expected 20, rank 23, gap 22), 94 iterations, converged True, samples/comp^2 64 | eye ICs none | autoreject removed 6 of 40 | min kept per class 7 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [0.6 min]
+2026-10-29 13:08:55  trad S12 primary: CORE 0.100 (p 0.9690) | after vEOG regression 0.300 (p 0.3237) | sham 0.350 | MDM 0.150 | LR_cov 0.225 | vEOG22 0.175 (p 0.8531) [2.4 min]
+2026-10-29 13:11:36  trad S12 contiguous folds (sensitivity): CORE 0.211 (p 0.6114) | after vEOG regression 0.142 (p 0.9251) | sham 0.264 | MDM 0.158 | LR_cov 0.158 | vEOG22 0.072 (p 0.9890) [2.7 min]
+2026-10-29 13:11:36  trad S12 saved [5.1 min]
+2026-10-29 13:11:36  === trad S13 preprocessing ===
+2026-10-29 13:11:37  trad S13: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 8.2 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 18.3, 100: 1.1, 120: 19.2} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:12:02  trad S13 prep: bad channels ['F7', 'F8', 'Fp2', 'T7'] | ICA 19 comps (expected 19, rank 23, gap 21), 49 iterations, converged True, samples/comp^2 89 | eye ICs [0, 8] | autoreject removed 0 of 40 | min kept per class 10 -> included | virtual-site interpolated ['F8', 'F7', 'Fp2'] [0.4 min]
+2026-10-29 13:15:23  trad S13 primary: CORE 0.250 (p 0.5445) | after vEOG regression 0.225 (p 0.6993) | sham 0.275 | MDM 0.350 | LR_cov 0.325 | vEOG22 0.325 (p 0.1988) [3.3 min]
+2026-10-29 13:18:24  trad S13 contiguous folds (sensitivity): CORE 0.372 (p 0.0380) | after vEOG regression 0.111 (p 0.9780) | sham 0.349 | MDM 0.242 | LR_cov 0.242 | vEOG22 0.237 (p 0.4985) [3.0 min]
+2026-10-29 13:18:24  trad S13 saved [6.4 min]
+2026-10-29 13:18:24  === trad S14 preprocessing ===
+2026-10-29 13:18:25  trad S14: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 13.7 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 2.9, 100: 1.0, 120: 2.1} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:18:55  trad S14 prep: bad channels ['C3', 'F7', 'Fp1', 'Fp2', 'T7'] | ICA 18 comps (expected 18, rank 23, gap 22), 53 iterations, converged True, samples/comp^2 102 | eye ICs [15] | autoreject removed 2 of 40 | min kept per class 9 -> included | virtual-site interpolated ['F7', 'Fp1', 'Fp2'] [0.5 min]
+2026-10-29 13:21:32  trad S14 primary: CORE 0.200 (p 0.7722) | after vEOG regression 0.300 (p 0.3017) | sham 0.275 | MDM 0.075 | LR_cov 0.100 | vEOG22 0.125 (p 0.9530) [2.6 min]
+2026-10-29 13:24:05  trad S14 contiguous folds (sensitivity): CORE 0.158 (p 0.8591) | after vEOG regression 0.383 (p 0.0539) | sham 0.150 | MDM 0.142 | LR_cov 0.125 | vEOG22 0.192 (p 0.7942) [2.5 min]
+2026-10-29 13:24:05  trad S14 saved [5.2 min]
+2026-10-29 13:24:05  === trad S15 preprocessing ===
+2026-10-29 13:24:06  trad S15: {'n_trials': 40, 'per_word': {'RETROCEDER': 10, 'IZQUIERDA': 10, 'DERECHA': 10, 'AVANZAR': 10}, 'gyro_dropped': ['Gyro 1', 'Gyro 2', 'Gyro 3'], 'unit': 'microvolts (E-3 E3.1)'} | 8.2 min at 500 Hz -> 250 Hz | median SD 9.0 uV | mains ratio 50/60/100/120 {50: 0.9, 60: 2.6, 100: 1.2, 120: 1.3} -> notch [60.0] | RANSAC off
+2026-10-29 13:24:37  trad S15 prep: bad channels ['F7', 'F8', 'M2', 'O2', 'T7', 'T8'] | ICA 17 comps (expected 17, rank 23, gap 20), 57 iterations, converged True, samples/comp^2 114 | eye ICs [1] | autoreject removed 1 of 40 | min kept per class 9 -> included | virtual-site interpolated ['F8', 'F7'] [0.5 min]
+2026-10-29 13:27:13  trad S15 primary: CORE 0.175 (p 0.8472) | after vEOG regression 0.250 (p 0.5634) | sham 0.225 | MDM 0.075 | LR_cov 0.025 | vEOG22 0.250 (p 0.5255) [2.6 min]
+2026-10-29 13:29:49  trad S15 contiguous folds (sensitivity): CORE 0.318 (p 0.1818) | after vEOG regression 0.369 (p 0.0709) | sham 0.236 | MDM 0.129 | LR_cov 0.204 | vEOG22 0.164 (p 0.8082) [2.6 min]
+2026-10-29 13:29:49  trad S15 saved [5.2 min]
+2026-10-29 13:29:49  === gam S01 preprocessing ===
+2026-10-29 13:29:53  gam S01: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 120}} | 12.0 min at 500 Hz -> 250 Hz | median SD 43.2 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 2.4, 100: 1.1, 120: 1.2} -> notch [60.0] | RANSAC off
+2026-10-29 13:30:16  gam S01 EXCLUDED (E-3 E3.2): 8 of 24 channels bad ['F3', 'F4', 'F7', 'F8', 'Fp2', 'M2', 'T7', 'T8']
+2026-10-29 13:30:17  gam S01 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 13:30:17  === gam S02 preprocessing ===
+2026-10-29 13:30:18  gam S02: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 120}} | 11.9 min at 500 Hz -> 250 Hz | median SD 45.7 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.4, 100: 1.0, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 13:31:08  gam S02 prep: bad channels ['T7'] | ICA 22 comps (expected 22, rank 23, gap 22), 59 iterations, converged True, samples/comp^2 118 | eye ICs [5] | autoreject removed 3 of 120 | min kept per class 29 -> included | virtual-site interpolated none [0.9 min]
+2026-10-29 13:31:08  gam S02: 117 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 13:32:55  gam S02 primary: CORE 0.232 (p 0.6683) | after vEOG regression 0.225 (p 0.6973) | sham 0.293 | MDM 0.267 | LR_cov 0.193 | vEOG22 0.273 (p 0.2927) [1.8 min]
+2026-10-29 13:32:55  gam S02: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:32:55  gam S02 saved [1.8 min]
+2026-10-29 13:32:55  === gam S03 preprocessing ===
+2026-10-29 13:32:58  gam S03: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 119, 'early': 1}} | 11.9 min at 500 Hz -> 250 Hz | median SD 50.9 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 1.3, 100: 1.1, 120: 1.3} -> notch none | RANSAC off
+2026-10-29 13:33:41  gam S03 prep: bad channels ['F7', 'M2', 'P4', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 23), 49 iterations, converged True, samples/comp^2 154 | eye ICs [0] | autoreject removed 14 of 120 | min kept per class 26 -> included | virtual-site interpolated ['F7'] [0.8 min]
+2026-10-29 13:33:42  gam S03: 105 kept trials, excluded as incorrect/early 1, 'No word' kept 0
+2026-10-29 13:35:26  gam S03 primary: CORE 0.258 (p 0.4256) | after vEOG regression 0.248 (p 0.5065) | sham 0.244 | MDM 0.218 | LR_cov 0.265 | vEOG22 0.265 (p 0.3506) [1.7 min]
+2026-10-29 13:35:26  gam S03: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:35:26  gam S03 saved [1.7 min]
+2026-10-29 13:35:26  === gam S04 preprocessing ===
+2026-10-29 13:35:29  gam S04: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 120}} | 11.8 min at 500 Hz -> 250 Hz | median SD 37.2 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 60.8, 100: 1.1, 120: 46.2} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:36:10  gam S04 prep: bad channels ['M1', 'P8', 'T7', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 19), 46 iterations, converged True, samples/comp^2 154 | eye ICs [5] | autoreject removed 4 of 120 | min kept per class 28 -> included | virtual-site interpolated none [0.7 min]
+2026-10-29 13:36:11  gam S04: 116 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 13:37:55  gam S04 primary: CORE 0.312 (p 0.0939) | after vEOG regression 0.325 (p 0.0340) | sham 0.247 | MDM 0.284 | LR_cov 0.257 | vEOG22 0.262 (p 0.3826) [1.7 min]
+2026-10-29 13:37:55  gam S04: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:37:55  gam S04 saved [1.7 min]
+2026-10-29 13:37:55  === gam S05 preprocessing ===
+2026-10-29 13:37:57  gam S05: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 119, 'early': 1}} | 11.9 min at 500 Hz -> 250 Hz | median SD 47.8 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.5, 100: 1.1, 120: 0.8} -> notch none | RANSAC off
+2026-10-29 13:38:48  gam S05 prep: bad channels ['M1', 'T7', 'T8'] | ICA 20 comps (expected 20, rank 23, gap 20), 68 iterations, converged True, samples/comp^2 61 | eye ICs [0] | autoreject removed 5 of 120 | min kept per class 28 -> included | virtual-site interpolated none [0.9 min]
+2026-10-29 13:38:49  gam S05: 115 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 13:40:46  gam S05 primary: CORE 0.285 (p 0.2348) | after vEOG regression 0.208 (p 0.8252) | sham 0.241 | MDM 0.225 | LR_cov 0.227 | vEOG22 0.267 (p 0.3377) [2.0 min]
+2026-10-29 13:40:46  gam S05: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:40:46  gam S05 saved [2.0 min]
+2026-10-29 13:40:46  === gam S06 preprocessing ===
+2026-10-29 13:40:49  gam S06: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 114, 'incorrect': 5, 'early': 1}} | 12.0 min at 500 Hz -> 250 Hz | median SD 38.7 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 1.5, 100: 1.1, 120: 1.5} -> notch none | RANSAC off
+2026-10-29 13:41:47  gam S06 prep: bad channels ['F3', 'Fz', 'T7', 'T8'] | ICA 19 comps (expected 19, rank 19, gap 22), 48 iterations, converged True, samples/comp^2 152 | eye ICs [0] | autoreject removed 2 of 120 | min kept per class 29 -> included | virtual-site interpolated none [1.0 min]
+2026-10-29 13:41:48  gam S06: 113 kept trials, excluded as incorrect/early 5, 'No word' kept 0
+2026-10-29 13:43:50  gam S06 primary: CORE 0.226 (p 0.7033) | after vEOG regression 0.249 (p 0.5025) | sham 0.243 | MDM 0.286 | LR_cov 0.278 | vEOG22 0.362 (p 0.0150) [2.0 min]
+2026-10-29 13:43:50  gam S06: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:43:50  gam S06 saved [2.0 min]
+2026-10-29 13:43:50  === gam S07 preprocessing ===
+2026-10-29 13:43:51  gam S07 FAILED: unrecognised Said entries: [97]
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 632, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 435, in preprocess
+    d = LOADERS[u](s)
+        ^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 333, in load_gam
+    raise RuntimeError("unrecognised Said entries: %s" % list(unk.index))
+RuntimeError: unrecognised Said entries: [97]
+
+2026-10-29 13:43:51  === gam S08 preprocessing ===
+2026-10-29 13:43:53  gam S08: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 109, 'early': 5, 'incorrect': 3, 'noword': 3}} | 11.9 min at 500 Hz -> 250 Hz | median SD 37.3 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 1.0, 100: 1.1, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 13:44:44  gam S08 prep: bad channels ['F7', 'F8', 'T7', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 22), 50 iterations, converged True, samples/comp^2 153 | eye ICs none | autoreject removed 7 of 120 | min kept per class 27 -> included | virtual-site interpolated ['F8', 'F7'] [0.9 min]
+2026-10-29 13:44:45  gam S08: 106 kept trials, excluded as incorrect/early 7, 'No word' kept 3
+2026-10-29 13:46:43  gam S08 primary: CORE 0.316 (p 0.0909) | after vEOG regression 0.280 (p 0.2607) | sham 0.218 | MDM 0.282 | LR_cov 0.269 | vEOG22 0.194 (p 0.8941) [2.0 min]
+2026-10-29 13:48:30  gam S08 without 'No word' (sensitivity): CORE 0.265 (p 0.3876) | after vEOG regression 0.274 (p 0.3067) | sham 0.349 | MDM 0.285 | LR_cov 0.258 | vEOG22 0.206 (p 0.8132) [1.8 min]
+2026-10-29 13:48:30  gam S08 saved [3.8 min]
+2026-10-29 13:48:30  === gam S09 preprocessing ===
+2026-10-29 13:48:32  gam S09: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 120}} | 11.8 min at 500 Hz -> 250 Hz | median SD 42.9 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 1.3, 100: 1.1, 120: 1.2} -> notch none | RANSAC off
+2026-10-29 13:49:19  gam S09 prep: bad channels ['F8', 'Fp2', 'Fz'] | ICA 20 comps (expected 20, rank 23, gap 22), 53 iterations, converged True, samples/comp^2 63 | eye ICs [0, 2, 18] | autoreject removed 0 of 120 | min kept per class 30 -> included | virtual-site interpolated ['F8', 'Fp2'] [0.8 min]
+2026-10-29 13:49:20  gam S09: 120 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 13:51:10  gam S09 primary: CORE 0.304 (p 0.1249) | after vEOG regression 0.305 (p 0.1039) | sham 0.297 | MDM 0.281 | LR_cov 0.315 | vEOG22 0.214 (p 0.7612) [1.8 min]
+2026-10-29 13:51:10  gam S09: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:51:10  gam S09 saved [1.8 min]
+2026-10-29 13:51:10  === gam S10 preprocessing ===
+2026-10-29 13:51:13  gam S10: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 112, 'noword': 7, 'incorrect': 1}} | 11.9 min at 500 Hz -> 250 Hz | median SD 39.0 uV | mains ratio 50/60/100/120 {50: 1.0, 60: 2.7, 100: 1.2, 120: 2.1} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:52:28  gam S10 prep: bad channels ['Fp2', 'T7'] | ICA 21 comps (expected 21, rank 23, gap 23), 153 iterations, converged True, samples/comp^2 110 | eye ICs [0] | autoreject removed 0 of 120 | min kept per class 30 -> included | virtual-site interpolated ['Fp2'] [1.3 min]
+2026-10-29 13:52:29  gam S10: 119 kept trials, excluded as incorrect/early 1, 'No word' kept 7
+2026-10-29 13:54:21  gam S10 primary: CORE 0.210 (p 0.8102) | after vEOG regression 0.190 (p 0.9141) | sham 0.152 | MDM 0.203 | LR_cov 0.300 | vEOG22 0.240 (p 0.5724) [1.9 min]
+2026-10-29 13:56:06  gam S10 without 'No word' (sensitivity): CORE 0.227 (p 0.6733) | after vEOG regression 0.235 (p 0.6244) | sham 0.235 | MDM 0.246 | LR_cov 0.315 | vEOG22 0.233 (p 0.6613) [1.7 min]
+2026-10-29 13:56:06  gam S10 saved [3.6 min]
+2026-10-29 13:56:06  === gam S11 preprocessing ===
+2026-10-29 13:56:09  gam S11: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 120}} | 11.8 min at 500 Hz -> 250 Hz | median SD 48.2 uV | mains ratio 50/60/100/120 {50: 1.3, 60: 2.9, 100: 1.1, 120: 1.3} -> notch [60.0] | RANSAC off
+2026-10-29 13:57:01  gam S11 prep: bad channels ['C3', 'C4', 'T7'] | ICA 20 comps (expected 20, rank 23, gap 22), 71 iterations, converged True, samples/comp^2 81 | eye ICs [0] | autoreject removed 1 of 120 | min kept per class 29 -> included | virtual-site interpolated none [0.9 min]
+2026-10-29 13:57:01  gam S11: 119 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 13:58:40  gam S11 primary: CORE 0.228 (p 0.6763) | after vEOG regression 0.254 (p 0.4356) | sham 0.255 | MDM 0.221 | LR_cov 0.253 | vEOG22 0.338 (p 0.0280) [1.6 min]
+2026-10-29 13:58:40  gam S11: no 'No word' trials - sensitivity identical to primary
+2026-10-29 13:58:40  gam S11 saved [1.6 min]
+2026-10-29 13:58:40  === gam S12 preprocessing ===
+2026-10-29 13:58:42  gam S12: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 119, 'incorrect': 1}} | 12.0 min at 500 Hz -> 250 Hz | median SD 43.4 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 4.2, 100: 1.3, 120: 2.1} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 13:59:37  gam S12 prep: bad channels ['CPz', 'Fp1', 'Fp2', 'T7'] | ICA 19 comps (expected 19, rank 23, gap 20), 52 iterations, converged True, samples/comp^2 141 | eye ICs [0] | autoreject removed 16 of 120 | min kept per class 21 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [0.9 min]
+2026-10-29 13:59:37  gam S12: 103 kept trials, excluded as incorrect/early 1, 'No word' kept 0
+2026-10-29 14:01:14  gam S12 primary: CORE 0.324 (p 0.0949) | after vEOG regression 0.186 (p 0.9221) | sham 0.259 | MDM 0.303 | LR_cov 0.286 | vEOG22 0.246 (p 0.5455) [1.6 min]
+2026-10-29 14:01:14  gam S12: no 'No word' trials - sensitivity identical to primary
+2026-10-29 14:01:14  gam S12 saved [1.6 min]
+2026-10-29 14:01:14  === gam S13 preprocessing ===
+2026-10-29 14:01:16  gam S13: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 119, 'incorrect': 1}} | 11.9 min at 500 Hz -> 250 Hz | median SD 39.7 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 4.2, 100: 1.2, 120: 1.4} -> notch [60.0] | RANSAC off
+2026-10-29 14:02:01  gam S13 prep: bad channels ['T7', 'T8'] | ICA 21 comps (expected 21, rank 23, gap 23), 56 iterations, converged True, samples/comp^2 106 | eye ICs [0, 2, 19] | autoreject removed 25 of 120 | min kept per class 21 -> included | virtual-site interpolated none [0.8 min]
+2026-10-29 14:02:01  gam S13: 94 kept trials, excluded as incorrect/early 1, 'No word' kept 0
+2026-10-29 14:03:44  gam S13 primary: CORE 0.238 (p 0.6064) | after vEOG regression 0.265 (p 0.3726) | sham 0.276 | MDM 0.192 | LR_cov 0.216 | vEOG22 0.273 (p 0.3367) [1.7 min]
+2026-10-29 14:03:44  gam S13: no 'No word' trials - sensitivity identical to primary
+2026-10-29 14:03:44  gam S13 saved [1.7 min]
+2026-10-29 14:03:44  === gam S14 preprocessing ===
+2026-10-29 14:03:47  gam S14: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 117, 'noword': 3}} | 11.9 min at 500 Hz -> 250 Hz | median SD 50.5 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 13.7, 100: 1.2, 120: 4.9} -> notch [60.0, 120.0] | RANSAC off
+2026-10-29 14:04:37  gam S14 prep: bad channels ['C4', 'Fp1', 'Fp2', 'T7', 'T8'] | ICA 18 comps (expected 18, rank 23, gap 22), 54 iterations, converged True, samples/comp^2 173 | eye ICs [2, 8] | autoreject removed 4 of 120 | min kept per class 27 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [0.9 min]
+2026-10-29 14:04:38  gam S14: 116 kept trials, excluded as incorrect/early 0, 'No word' kept 3
+2026-10-29 14:06:20  gam S14 primary: CORE 0.234 (p 0.6244) | after vEOG regression 0.242 (p 0.5564) | sham 0.313 | MDM 0.280 | LR_cov 0.225 | vEOG22 0.255 (p 0.4256) [1.7 min]
+2026-10-29 14:08:06  gam S14 without 'No word' (sensitivity): CORE 0.203 (p 0.8511) | after vEOG regression 0.287 (p 0.2178) | sham 0.218 | MDM 0.306 | LR_cov 0.221 | vEOG22 0.269 (p 0.3137) [1.8 min]
+2026-10-29 14:08:06  gam S14 saved [3.5 min]
+2026-10-29 14:08:06  === gam S15 preprocessing ===
+2026-10-29 14:08:07  gam S15 FAILED: unrecognised Said entries: [108]
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 632, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 435, in preprocess
+    d = LOADERS[u](s)
+        ^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 333, in load_gam
+    raise RuntimeError("unrecognised Said entries: %s" % list(unk.index))
+RuntimeError: unrecognised Said entries: [108]
+
+2026-10-29 14:08:07  TIER 2 STAGE 1 DONE: {'trad': [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], 'gam': [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14]}
+2026-10-29 14:15:00  plans verified: plan v3, E-1, E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de), E-3 (sha256 6f3dc04c15099561c42e6651d0280f2ae67c960a7abb46302fe115b6eaaeaa6f)
+2026-10-29 14:15:00  gam S01 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 14:15:00  === gam S07 preprocessing ===
+2026-10-29 14:15:03  gam S07: Said entries at trials [97] are not error codes; coded errors 2 = authors' total -> counted as correct (E-4)
+2026-10-29 14:15:05  gam S07: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 118, 'incorrect': 2}} | 11.8 min at 500 Hz -> 250 Hz | median SD 35.2 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.4, 100: 1.1, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 14:15:58  gam S07 prep: bad channels ['Fp1', 'Fp2', 'T7', 'T8'] | ICA 19 comps (expected 19, rank 23, gap 22), 51 iterations, converged True, samples/comp^2 158 | eye ICs [0] | autoreject removed 36 of 120 | min kept per class 18 -> included | virtual-site interpolated ['Fp1', 'Fp2'] [1.0 min]
+2026-10-29 14:15:59  gam S07: 84 kept trials, excluded as incorrect/early 0, 'No word' kept 0
+2026-10-29 14:17:57  gam S07 primary: CORE 0.208 (p 0.7512) | after vEOG regression 0.260 (p 0.4346) | sham 0.303 | MDM 0.351 | LR_cov 0.344 | vEOG22 0.285 (p 0.2657) [2.0 min]
+2026-10-29 14:17:57  gam S07: no 'No word' trials - sensitivity identical to primary
+2026-10-29 14:17:57  gam S07 saved [2.0 min]
+2026-10-29 14:17:57  === gam S15 preprocessing ===
+2026-10-29 14:17:59  gam S15: Said entries at trials [108] are not error codes; coded errors 2 = authors' total -> counted as correct (E-4)
+2026-10-29 14:18:00  gam S15: {'n_trials': 120, 'maze_sizes': [44, 38, 38], 'unit': 'microvolts (E-3 E3.1; unit field empty)', 'said': {'ok': 118, 'incorrect': 1, 'early': 1}} | 11.8 min at 500 Hz -> 250 Hz | median SD 36.6 uV | mains ratio 50/60/100/120 {50: 1.1, 60: 1.2, 100: 1.0, 120: 1.3} -> notch none | RANSAC off
+2026-10-29 14:18:59  gam S15 prep: bad channels ['C3', 'F7', 'M2', 'P8', 'T7', 'T8'] | ICA 17 comps (expected 17, rank 23, gap 20), 97 iterations, converged True, samples/comp^2 196 | eye ICs [2] | autoreject removed 1 of 120 | min kept per class 29 -> included | virtual-site interpolated ['F7'] [1.0 min]
+2026-10-29 14:19:00  gam S15: 117 kept trials, excluded as incorrect/early 2, 'No word' kept 0
+2026-10-29 14:21:45  gam S15 primary: CORE 0.259 (p 0.4066) | after vEOG regression 0.282 (p 0.2308) | sham 0.288 | MDM 0.278 | LR_cov 0.215 | vEOG22 0.266 (p 0.3596) [2.8 min]
+2026-10-29 14:21:45  gam S15: no 'No word' trials - sensitivity identical to primary
+2026-10-29 14:21:45  gam S15 saved [2.8 min]
+2026-10-29 14:21:45  TIER 2 STAGE 1 DONE: {'gam': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}
+2026-10-29 15:13:58  stage 2 start: versions {'torch': '2.13.0', 'braindecode': '1.8.1', 'skorch': '1.4.0'}, threads 8
+2026-10-29 15:14:32  trad S01 EEGNet: 0.300 (folds [0.275 0.2   0.35  0.425 0.25 ]) [0.6 min]
+2026-10-29 15:14:43  trad S01 ShallowConvNet: 0.245 (folds [0.225 0.275 0.25  0.25  0.225]) [0.7 min]
+2026-10-29 15:15:07  trad S02 EEGNet: 0.225 (folds [0.1   0.2   0.225 0.25  0.35 ]) [0.4 min]
+2026-10-29 15:15:16  trad S02 ShallowConvNet: 0.250 (folds [0.225 0.225 0.25  0.275 0.275]) [0.6 min]
+2026-10-29 15:16:25  trad S04 EEGNet: 0.255 (folds [0.3   0.225 0.225 0.25  0.275]) [1.1 min]
+2026-10-29 15:16:35  trad S04 ShallowConvNet: 0.245 (folds [0.225 0.3   0.25  0.225 0.225]) [1.3 min]
+2026-10-29 15:17:03  trad S05 EEGNet: 0.240 (folds [0.275 0.275 0.275 0.15  0.225]) [0.5 min]
+2026-10-29 15:17:12  trad S05 ShallowConvNet: 0.220 (folds [0.225 0.2   0.25  0.225 0.2  ]) [0.6 min]
+2026-10-29 15:17:40  trad S06 EEGNet: 0.260 (folds [0.175 0.25  0.25  0.375 0.25 ]) [0.5 min]
+2026-10-29 15:17:52  trad S06 ShallowConvNet: 0.260 (folds [0.25  0.275 0.225 0.3   0.25 ]) [0.7 min]
+2026-10-29 15:18:18  trad S07 EEGNet: 0.255 (folds [0.275 0.25  0.225 0.3   0.225]) [0.4 min]
+2026-10-29 15:18:27  trad S07 ShallowConvNet: 0.250 (folds [0.175 0.275 0.25  0.275 0.275]) [0.6 min]
+2026-10-29 15:18:54  trad S08 EEGNet: 0.195 (folds [0.225 0.2   0.125 0.175 0.25 ]) [0.4 min]
+2026-10-29 15:19:04  trad S08 ShallowConvNet: 0.240 (folds [0.25  0.225 0.225 0.275 0.225]) [0.6 min]
+2026-10-29 15:19:38  trad S09 EEGNet: 0.230 (folds [0.15  0.275 0.225 0.325 0.175]) [0.6 min]
+2026-10-29 15:19:47  trad S09 ShallowConvNet: 0.265 (folds [0.25  0.3   0.25  0.25  0.275]) [0.7 min]
+2026-10-29 15:20:12  trad S10 EEGNet: 0.255 (folds [0.325 0.25  0.125 0.275 0.3  ]) [0.4 min]
+2026-10-29 15:20:21  trad S10 ShallowConvNet: 0.265 (folds [0.275 0.25  0.25  0.25  0.3  ]) [0.6 min]
+2026-10-29 15:20:48  trad S11 EEGNet: 0.220 (folds [0.225 0.225 0.225 0.225 0.2  ]) [0.4 min]
+2026-10-29 15:20:57  trad S11 ShallowConvNet: 0.235 (folds [0.225 0.275 0.2   0.275 0.2  ]) [0.6 min]
+2026-10-29 15:21:22  trad S12 EEGNet: 0.260 (folds [0.25  0.2   0.325 0.3   0.225]) [0.4 min]
+2026-10-29 15:21:31  trad S12 ShallowConvNet: 0.255 (folds [0.25  0.225 0.25  0.3   0.25 ]) [0.6 min]
+2026-10-29 15:22:02  trad S13 EEGNet: 0.285 (folds [0.275 0.3   0.375 0.125 0.35 ]) [0.5 min]
+2026-10-29 15:22:13  trad S13 ShallowConvNet: 0.250 (folds [0.275 0.25  0.175 0.275 0.275]) [0.7 min]
+2026-10-29 15:22:38  trad S14 EEGNet: 0.285 (folds [0.2   0.275 0.325 0.35  0.275]) [0.4 min]
+2026-10-29 15:22:45  trad S14 ShallowConvNet: 0.255 (folds [0.225 0.275 0.25  0.225 0.3  ]) [0.5 min]
+2026-10-29 15:23:10  trad S15 EEGNet: 0.290 (folds [0.35  0.325 0.15  0.275 0.35 ]) [0.4 min]
+2026-10-29 15:23:21  trad S15 ShallowConvNet: 0.265 (folds [0.275 0.25  0.275 0.25  0.275]) [0.6 min]
+2026-10-29 15:26:28  gam S02 EEGNet: 0.316 (folds [0.347 0.26  0.341]) [3.1 min]
+2026-10-29 15:27:27  gam S02 ShallowConvNet: 0.256 (folds [0.237 0.269 0.263]) [4.1 min]
+2026-10-29 15:29:54  gam S03 EEGNet: 0.238 (folds [0.259 0.249 0.207]) [2.5 min]
+2026-10-29 15:30:57  gam S03 ShallowConvNet: 0.287 (folds [0.3   0.281 0.278]) [3.5 min]
+2026-10-29 15:34:08  gam S04 EEGNet: 0.271 (folds [0.277 0.263 0.275]) [3.2 min]
+2026-10-29 15:35:28  gam S04 ShallowConvNet: 0.219 (folds [0.259 0.225 0.172]) [4.5 min]
+2026-10-29 15:37:55  gam S05 EEGNet: 0.242 (folds [0.262 0.216 0.248]) [2.5 min]
+2026-10-29 15:38:43  gam S05 ShallowConvNet: 0.279 (folds [0.314 0.257 0.267]) [3.2 min]
+2026-10-29 15:40:28  gam S06 EEGNet: 0.274 (folds [0.211 0.298 0.313]) [1.8 min]
+2026-10-29 15:41:12  gam S06 ShallowConvNet: 0.292 (folds [0.314 0.243 0.318]) [2.5 min]
+2026-10-29 15:42:32  gam S07 EEGNet: 0.307 (folds [0.296 0.335 0.29 ]) [1.3 min]
+2026-10-29 15:43:10  gam S07 ShallowConvNet: 0.267 (folds [0.246 0.29  0.264]) [2.0 min]
+2026-10-29 15:45:21  gam S08 EEGNet: 0.307 (folds [0.302 0.329 0.29 ]) [2.2 min]
+2026-10-29 15:46:03  gam S08 ShallowConvNet: 0.284 (folds [0.201 0.324 0.327]) [2.9 min]
+2026-10-29 15:48:39  gam S09 EEGNet: 0.304 (folds [0.283 0.303 0.326]) [2.6 min]
+2026-10-29 15:49:23  gam S09 ShallowConvNet: 0.277 (folds [0.285 0.257 0.29 ]) [3.3 min]
+2026-10-29 15:52:19  gam S10 EEGNet: 0.285 (folds [0.302 0.268 0.285]) [2.9 min]
+2026-10-29 15:53:06  gam S10 ShallowConvNet: 0.283 (folds [0.256 0.325 0.268]) [3.7 min]
+2026-10-29 15:56:38  gam S11 EEGNet: 0.316 (folds [0.29  0.344 0.314]) [3.5 min]
+2026-10-29 15:57:39  gam S11 ShallowConvNet: 0.238 (folds [0.217 0.252 0.246]) [4.5 min]
+2026-10-29 15:59:41  gam S12 EEGNet: 0.280 (folds [0.283 0.332 0.223]) [2.0 min]
+2026-10-29 16:00:40  gam S12 ShallowConvNet: 0.236 (folds [0.245 0.258 0.204]) [3.0 min]
+2026-10-29 16:02:59  gam S13 EEGNet: 0.245 (folds [0.248 0.247 0.24 ]) [2.3 min]
+2026-10-29 16:04:20  gam S13 ShallowConvNet: 0.255 (folds [0.231 0.262 0.274]) [3.7 min]
+2026-10-29 16:07:50  gam S14 EEGNet: 0.285 (folds [0.272 0.27  0.314]) [3.5 min]
+2026-10-29 16:09:01  gam S14 ShallowConvNet: 0.230 (folds [0.248 0.157 0.285]) [4.7 min]
+2026-10-29 16:11:48  gam S15 EEGNet: 0.263 (folds [0.32  0.258 0.212]) [2.8 min]
+2026-10-29 16:13:14  gam S15 ShallowConvNet: 0.226 (folds [0.266 0.229 0.183]) [4.2 min]
+2026-10-29 16:13:14  TIER 2 STAGE 2 pass finished for ['trad', 'gam']
+2026-10-29 21:06:15  plans verified: plan v3, E-1, E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de), E-3 (sha256 6f3dc04c15099561c42e6651d0280f2ae67c960a7abb46302fe115b6eaaeaa6f)
+2026-10-29 21:06:15  === feis S01 preprocessing ===
+2026-10-29 21:06:22  feis S01: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 12.7 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 0.8, 100: 1.0, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 21:06:39  feis S01 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:06:39  === feis S02 preprocessing ===
+2026-10-29 21:06:45  feis S02: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 26.0 uV | mains ratio 50/60/100/120 {50: 169.2, 60: 0.9, 100: 1.1, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:07:01  feis S02 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:07:01  === feis S03 preprocessing ===
+2026-10-29 21:07:08  feis S03: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 12.7 uV | mains ratio 50/60/100/120 {50: 4.9, 60: 0.6, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:07:52  feis S03 EXCLUDED (E-3 E3.2): 7 of 14 channels bad ['F3', 'F7', 'F8', 'FC5', 'FC6', 'T7', 'T8']
+2026-10-29 21:07:52  feis S03 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:07:52  === feis S04 preprocessing ===
+2026-10-29 21:07:59  feis S04: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 12.9 uV | mains ratio 50/60/100/120 {50: 11.4, 60: 1.0, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:08:12  feis S04 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:08:12  === feis S05 preprocessing ===
+2026-10-29 21:08:18  feis S05: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 29.4 uV | mains ratio 50/60/100/120 {50: 1172.7, 60: 0.7, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:08:33  feis S05 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:08:33  === feis S06 preprocessing ===
+2026-10-29 21:08:38  feis S06: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 14.5 uV | mains ratio 50/60/100/120 {50: 1.9, 60: 0.6, 100: 1.1, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:08:51  feis S06 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:08:51  === feis S07 preprocessing ===
+2026-10-29 21:08:57  feis S07: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 13.1 uV | mains ratio 50/60/100/120 {50: 0.2, 60: 0.5, 100: 1.1, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 21:10:42  feis S07 prep: bad channels none | ICA 13 comps (expected 13, rank 13, gap 13), 43 iterations, converged True, samples/comp^2 1262 | eye ICs [0, 1, 5] | autoreject removed 5 of 160 | min kept per class 8 -> included | virtual-site interpolated none [1.9 min]
+2026-10-29 21:13:33  feis S07 primary: CORE 0.037 (p 0.9031) | after vEOG regression 0.100 (p 0.0619) | sham 0.056 | MDM 0.056 | LR_cov 0.044 | vEOG22 0.037 (p 0.9211) [2.8 min]
+2026-10-29 21:16:25  feis S07 contiguous folds (sensitivity): CORE 0.085 (p 0.1588) | after vEOG regression 0.110 (p 0.0230) | sham 0.092 | MDM 0.058 | LR_cov 0.119 | vEOG22 0.060 (p 0.5445) [2.9 min]
+2026-10-29 21:16:25  feis S07 saved [5.7 min]
+2026-10-29 21:16:25  === feis S08 preprocessing ===
+2026-10-29 21:16:32  feis S08: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 7.4 uV | mains ratio 50/60/100/120 {50: 11.9, 60: 0.6, 100: 1.0, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:16:44  feis S08 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:16:44  === feis S09 preprocessing ===
+2026-10-29 21:16:51  feis S09: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 70.8 uV | mains ratio 50/60/100/120 {50: 338.8, 60: 1.0, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:17:05  feis S09 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:17:05  === feis S10 preprocessing ===
+2026-10-29 21:17:11  feis S10: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 15.7 uV | mains ratio 50/60/100/120 {50: 11.1, 60: 0.8, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:17:26  feis S10 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:17:26  === feis S11 preprocessing ===
+2026-10-29 21:17:33  feis S11: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 11.9 uV | mains ratio 50/60/100/120 {50: 12.1, 60: 0.7, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:17:48  feis S11 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:17:48  === feis S12 preprocessing ===
+2026-10-29 21:17:53  feis S12: {'n_trials': 112, 'per_label_min': 7, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 39.2 min at 256 Hz -> 250 Hz | median SD 46.1 uV | mains ratio 50/60/100/120 {50: 1225.8, 60: 1.1, 100: 1.1, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:18:51  feis S12 prep: bad channels ['F8', 'FC6'] | ICA 11 comps (expected 11, rank 11, gap 11), 28 iterations, converged True, samples/comp^2 842 | eye ICs [10] | autoreject removed 35 of 112 | min kept per class 3 -> EXCLUDED (plan v3 2.3) | virtual-site interpolated ['F8'] [1.0 min]
+2026-10-29 21:18:51  feis S12 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:18:51  === feis S13 preprocessing ===
+2026-10-29 21:18:56  feis S13: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 19.0 uV | mains ratio 50/60/100/120 {50: 28.4, 60: 0.8, 100: 1.1, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:19:11  feis S13 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:19:12  === feis S14 preprocessing ===
+2026-10-29 21:19:18  feis S14: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 13.7 uV | mains ratio 50/60/100/120 {50: 1864.6, 60: 0.9, 100: 1.1, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:20:04  feis S14 EXCLUDED (E-3 E3.2): 6 of 14 channels bad ['F4', 'F8', 'O1', 'P8', 'T7', 'T8']
+2026-10-29 21:20:04  feis S14 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:20:04  === feis S15 preprocessing ===
+2026-10-29 21:20:10  feis S15: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 13.9 uV | mains ratio 50/60/100/120 {50: 33.7, 60: 0.9, 100: 1.0, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:20:23  feis S15 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:20:23  === feis S16 preprocessing ===
+2026-10-29 21:20:29  feis S16: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 22.6 uV | mains ratio 50/60/100/120 {50: 77.0, 60: 0.9, 100: 1.0, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:22:00  feis S16 prep: bad channels none | ICA 13 comps (expected 13, rank 14, gap 13), 36 iterations, converged True, samples/comp^2 790 | eye ICs [0, 1, 4] | autoreject removed 33 of 160 | min kept per class 5 -> included | virtual-site interpolated none [1.6 min]
+2026-10-29 21:24:17  feis S16 primary: CORE 0.044 (p 0.7742) | after vEOG regression 0.062 (p 0.5265) | sham 0.069 | MDM 0.031 | LR_cov 0.087 | vEOG22 0.069 (p 0.4116) [2.3 min]
+2026-10-29 21:26:06  feis S16 contiguous folds (sensitivity): CORE 0.079 (p 0.1708) | after vEOG regression 0.074 (p 0.2977) | sham 0.064 | MDM 0.057 | LR_cov 0.098 | vEOG22 0.067 (p 0.3646) [1.8 min]
+2026-10-29 21:26:06  feis S16 saved [4.1 min]
+2026-10-29 21:26:06  === feis S17 preprocessing ===
+2026-10-29 21:26:11  feis S17: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 15.4 uV | mains ratio 50/60/100/120 {50: 2.8, 60: 0.9, 100: 1.1, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:26:26  feis S17 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:26:26  === feis S18 preprocessing ===
+2026-10-29 21:26:31  feis S18: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 10.6 uV | mains ratio 50/60/100/120 {50: 0.2, 60: 0.6, 100: 1.0, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:26:42  feis S18 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:26:42  === feis S19 preprocessing ===
+2026-10-29 21:26:47  feis S19: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 7.5 uV | mains ratio 50/60/100/120 {50: 0.7, 60: 0.2, 100: 1.2, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:26:58  feis S19 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:26:58  === feis S20 preprocessing ===
+2026-10-29 21:27:03  feis S20: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 16.5 uV | mains ratio 50/60/100/120 {50: 2.3, 60: 0.9, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:27:15  feis S20 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:27:15  === feis S21 preprocessing ===
+2026-10-29 21:27:20  feis S21: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 10.2 uV | mains ratio 50/60/100/120 {50: 0.4, 60: 0.7, 100: 1.0, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 21:27:31  feis S21 FAILED: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+Traceback (most recent call last):
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 644, in <module>
+    log("=== %s S%02d preprocessing ===" % (u, s)); preprocess(u, s)
+                                                    ^^^^^^^^^^^^^^^^
+  File "G:\PROJECTS\EEG speech\tier2\tier2_run.py", line 472, in preprocess
+    ref.perform_reference()
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 145, in perform_reference
+    self.robust_reference(max_iterations)
+  File "C:\Users\<user>\AppData\Roaming\Python\Python312\site-packages\pyprep\reference.py", line 370, in robust_reference
+    raise ValueError(
+ValueError: RobustReference:TooManyBad Could not perform a robust reference -- not enough good channels
+
+2026-10-29 21:27:31  TIER 2 STAGE 1 DONE: {'feis': [7, 16]}
+2026-10-29 21:42:34  plans verified: plan v3, E-1, E-2 (sha256 f84232f7f7fba9babe3cebee511cce83feecf51074d6cdfbffad2c21427c42de), E-3 (sha256 6f3dc04c15099561c42e6651d0280f2ae67c960a7abb46302fe115b6eaaeaa6f)
+2026-10-29 21:42:34  === feis S01 preprocessing ===
+2026-10-29 21:42:46  feis S01: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 12.7 uV | mains ratio 50/60/100/120 {50: 1.2, 60: 0.8, 100: 1.0, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 21:43:12  feis S01 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:43:12  feis S01 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:43:12  === feis S02 preprocessing ===
+2026-10-29 21:43:25  feis S02: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 26.0 uV | mains ratio 50/60/100/120 {50: 169.2, 60: 0.9, 100: 1.1, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:43:52  feis S02 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:43:52  feis S02 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:43:52  feis S03 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:43:52  === feis S04 preprocessing ===
+2026-10-29 21:44:01  feis S04: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 12.9 uV | mains ratio 50/60/100/120 {50: 11.4, 60: 1.0, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:44:22  feis S04 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:44:22  feis S04 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:44:22  === feis S05 preprocessing ===
+2026-10-29 21:44:32  feis S05: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 29.4 uV | mains ratio 50/60/100/120 {50: 1172.7, 60: 0.7, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:44:54  feis S05 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:44:54  feis S05 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:44:54  === feis S06 preprocessing ===
+2026-10-29 21:45:03  feis S06: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 14.5 uV | mains ratio 50/60/100/120 {50: 1.9, 60: 0.6, 100: 1.1, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:45:27  feis S06 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:45:27  feis S06 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:45:27  === feis S08 preprocessing ===
+2026-10-29 21:45:36  feis S08: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 7.4 uV | mains ratio 50/60/100/120 {50: 11.9, 60: 0.6, 100: 1.0, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:45:55  feis S08 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:45:55  feis S08 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:45:55  === feis S09 preprocessing ===
+2026-10-29 21:46:04  feis S09: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 70.8 uV | mains ratio 50/60/100/120 {50: 338.8, 60: 1.0, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:46:25  feis S09 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:46:25  feis S09 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:46:25  === feis S10 preprocessing ===
+2026-10-29 21:46:35  feis S10: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 15.7 uV | mains ratio 50/60/100/120 {50: 11.1, 60: 0.8, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:46:57  feis S10 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:46:57  feis S10 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:46:57  === feis S11 preprocessing ===
+2026-10-29 21:47:09  feis S11: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 11.9 uV | mains ratio 50/60/100/120 {50: 12.1, 60: 0.7, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:47:35  feis S11 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:47:35  feis S11 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:47:35  feis S12 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:47:35  === feis S13 preprocessing ===
+2026-10-29 21:47:46  feis S13: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 19.0 uV | mains ratio 50/60/100/120 {50: 28.4, 60: 0.8, 100: 1.1, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:48:21  feis S13 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:48:21  feis S13 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:48:21  feis S14 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:48:21  === feis S15 preprocessing ===
+2026-10-29 21:48:32  feis S15: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 13.9 uV | mains ratio 50/60/100/120 {50: 33.7, 60: 0.9, 100: 1.0, 120: 1.1} -> notch [50.0] | RANSAC off
+2026-10-29 21:48:56  feis S15 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:48:57  feis S15 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:48:57  === feis S17 preprocessing ===
+2026-10-29 21:49:07  feis S17: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 15.4 uV | mains ratio 50/60/100/120 {50: 2.8, 60: 0.9, 100: 1.1, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:49:28  feis S17 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:49:28  feis S17 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:49:28  === feis S18 preprocessing ===
+2026-10-29 21:49:37  feis S18: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 10.6 uV | mains ratio 50/60/100/120 {50: 0.2, 60: 0.6, 100: 1.0, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:50:02  feis S18 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:50:02  feis S18 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:50:02  === feis S19 preprocessing ===
+2026-10-29 21:50:11  feis S19: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 7.5 uV | mains ratio 50/60/100/120 {50: 0.7, 60: 0.2, 100: 1.2, 120: 1.1} -> notch none | RANSAC off
+2026-10-29 21:50:38  feis S19 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:50:38  feis S19 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:50:38  === feis S20 preprocessing ===
+2026-10-29 21:50:49  feis S20: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 16.5 uV | mains ratio 50/60/100/120 {50: 2.3, 60: 0.9, 100: 1.0, 120: 1.0} -> notch [50.0] | RANSAC off
+2026-10-29 21:51:14  feis S20 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:51:14  feis S20 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:51:14  === feis S21 preprocessing ===
+2026-10-29 21:51:23  feis S21: {'n_trials': 160, 'per_label_min': 10, 'n_labels': 16, 'note': 'epochs concatenated; 1-s inter-epoch gaps not in file (E-2)'} | 56.0 min at 256 Hz -> 250 Hz | median SD 10.2 uV | mains ratio 50/60/100/120 {50: 0.4, 60: 0.7, 100: 1.0, 120: 1.0} -> notch none | RANSAC off
+2026-10-29 21:51:45  feis S21 EXCLUDED (E-6): robust reference could not be computed (RobustReference:TooManyBad Could not perform a robust reference -- not enough go)
+2026-10-29 21:51:45  feis S21 excluded (plan v3 2.3 / E-3 E3.2), not analysed
+2026-10-29 21:51:45  TIER 2 STAGE 1 DONE: {'feis': [7, 16]}
+2026-10-29 21:53:35  stage 2 start: versions {'torch': '2.13.0', 'braindecode': '1.8.1', 'skorch': '1.4.0'}, threads 8
+2026-10-29 22:06:43  feis S07 EEGNet: 0.056 (folds [0.05  0.025 0.069 0.081 0.056]) [13.1 min]
+2026-10-29 22:11:01  feis S07 ShallowConvNet: 0.059 (folds [0.081 0.062 0.05  0.056 0.044]) [17.4 min]
+2026-10-29 22:17:22  feis S16 EEGNet: 0.054 (folds [0.081 0.062 0.056 0.038 0.031]) [6.4 min]
+2026-10-29 22:20:05  feis S16 ShallowConvNet: 0.064 (folds [0.1   0.056 0.062 0.044 0.056]) [9.1 min]
+2026-10-29 22:20:05  TIER 2 STAGE 2 pass finished for ['feis']

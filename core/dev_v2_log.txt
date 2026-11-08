@@ -1,0 +1,47 @@
+2026-10-29 22:42:35  D-v2 start (protocol 47eafd61bef49c57)
+2026-10-29 22:42:59  robot P04 | NM+EQ 0.211/0.219 | NM+EQ+T 0.206/0.209 | NM+ST 0.178/0.176 | NM+ST+T 0.209/0.198 | sLDA+EQ 0.202/0.220 | sLDA+EQ+T 0.195/0.209 | sLDA+ST 0.211/0.196 | sLDA+ST+T 0.204/0.215
+2026-10-29 22:42:59  robot P04 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:43:16  robot P05 | NM+EQ 0.222/0.179 | NM+EQ+T 0.204/0.187 | NM+ST 0.167/0.210 | NM+ST+T 0.205/0.217 | sLDA+EQ 0.218/0.163 | sLDA+EQ+T 0.212/0.162 | sLDA+ST 0.217/0.181 | sLDA+ST+T 0.216/0.166
+2026-10-29 22:43:16  robot P05 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:43:39  robot P06 | NM+EQ 0.212/0.208 | NM+EQ+T 0.234/0.210 | NM+ST 0.215/0.253 | NM+ST+T 0.215/0.242 | sLDA+EQ 0.233/0.191 | sLDA+EQ+T 0.221/0.207 | sLDA+ST 0.206/0.196 | sLDA+ST+T 0.214/0.231
+2026-10-29 22:43:39  robot P06 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:44:00  robot P07 | NM+EQ 0.266/0.201 | NM+EQ+T 0.235/0.186 | NM+ST 0.212/0.207 | NM+ST+T 0.212/0.181 | sLDA+EQ 0.232/0.230 | sLDA+EQ+T 0.265/0.236 | sLDA+ST 0.182/0.182 | sLDA+ST+T 0.187/0.197
+2026-10-29 22:44:00  robot P07 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:44:17  robot P08 | NM+EQ 0.168/0.158 | NM+EQ+T 0.171/0.186 | NM+ST 0.206/0.227 | NM+ST+T 0.204/0.219 | sLDA+EQ 0.162/0.181 | sLDA+EQ+T 0.182/0.152 | sLDA+ST 0.210/0.215 | sLDA+ST+T 0.208/0.243
+2026-10-29 22:44:17  robot P08 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:44:38  robot P09 | NM+EQ 0.211/0.261 | NM+EQ+T 0.224/0.253 | NM+ST 0.150/0.247 | NM+ST+T 0.178/0.251 | sLDA+EQ 0.223/0.238 | sLDA+EQ+T 0.203/0.216 | sLDA+ST 0.206/0.190 | sLDA+ST+T 0.217/0.188
+2026-10-29 22:44:38  robot P09 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:45:00  robot P10 | NM+EQ 0.205/0.187 | NM+EQ+T 0.208/0.211 | NM+ST 0.198/0.165 | NM+ST+T 0.188/0.175 | sLDA+EQ 0.227/0.214 | sLDA+EQ+T 0.245/0.234 | sLDA+ST 0.205/0.191 | sLDA+ST+T 0.197/0.193
+2026-10-29 22:45:00  robot P10 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:45:19  robot P11 | NM+EQ 0.189/0.184 | NM+EQ+T 0.179/0.202 | NM+ST 0.215/0.163 | NM+ST+T 0.207/0.164 | sLDA+EQ 0.214/0.206 | sLDA+EQ+T 0.218/0.215 | sLDA+ST 0.205/0.175 | sLDA+ST+T 0.185/0.185
+2026-10-29 22:45:19  robot P11 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:45:36  robot P12 | NM+EQ 0.278/0.230 | NM+EQ+T 0.260/0.246 | NM+ST 0.248/0.213 | NM+ST+T 0.261/0.219 | sLDA+EQ 0.252/0.243 | sLDA+EQ+T 0.229/0.193 | sLDA+ST 0.230/0.195 | sLDA+ST+T 0.216/0.192
+2026-10-29 22:45:36  robot P12 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:45:57  robot P13 | NM+EQ 0.208/0.196 | NM+EQ+T 0.203/0.185 | NM+ST 0.194/0.206 | NM+ST+T 0.184/0.199 | sLDA+EQ 0.199/0.191 | sLDA+EQ+T 0.205/0.199 | sLDA+ST 0.167/0.177 | sLDA+ST+T 0.175/0.174
+2026-10-29 22:45:58  robot P13 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:46:19  robot P14 | NM+EQ 0.211/0.239 | NM+EQ+T 0.224/0.248 | NM+ST 0.185/0.184 | NM+ST+T 0.165/0.195 | sLDA+EQ 0.201/0.213 | sLDA+EQ+T 0.215/0.241 | sLDA+ST 0.181/0.216 | sLDA+ST+T 0.160/0.183
+2026-10-29 22:46:19  robot P14 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:46:41  robot P15 | NM+EQ 0.214/0.172 | NM+EQ+T 0.226/0.190 | NM+ST 0.198/0.180 | NM+ST+T 0.182/0.198 | sLDA+EQ 0.234/0.217 | sLDA+EQ+T 0.220/0.207 | sLDA+ST 0.209/0.230 | sLDA+ST+T 0.230/0.233
+2026-10-29 22:46:41  robot P15 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:47:56  TOL P01 | NM+EQ 0.313/0.254 | NM+EQ+T 0.308/0.258 | NM+ST 0.221/0.208 | NM+ST+T 0.238/0.250 | sLDA+EQ 0.233/0.225 | sLDA+EQ+T 0.238/0.271 | sLDA+ST 0.246/0.254 | sLDA+ST+T 0.300/0.254
+2026-10-29 22:47:57  TOL P01 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:49:26  TOL P02 | NM+EQ 0.301/0.284 | NM+EQ+T 0.322/0.271 | NM+ST 0.247/0.251 | NM+ST+T 0.280/0.280 | sLDA+EQ 0.322/0.314 | sLDA+EQ+T 0.317/0.302 | sLDA+ST 0.313/0.250 | sLDA+ST+T 0.346/0.242
+2026-10-29 22:49:26  TOL P02 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:50:48  TOL P03 | NM+EQ 0.233/0.300 | NM+EQ+T 0.233/0.307 | NM+ST 0.194/0.262 | NM+ST+T 0.187/0.257 | sLDA+EQ 0.289/0.285 | sLDA+EQ+T 0.309/0.302 | sLDA+ST 0.251/0.241 | sLDA+ST+T 0.260/0.308
+2026-10-29 22:50:48  TOL P03 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:52:23  TOL P04 | NM+EQ 0.249/0.286 | NM+EQ+T 0.253/0.278 | NM+ST 0.281/0.243 | NM+ST+T 0.238/0.260 | sLDA+EQ 0.283/0.277 | sLDA+EQ+T 0.286/0.298 | sLDA+ST 0.314/0.271 | sLDA+ST+T 0.276/0.266
+2026-10-29 22:52:23  TOL P04 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:53:49  TOL P05 | NM+EQ 0.286/0.246 | NM+EQ+T 0.268/0.257 | NM+ST 0.282/0.196 | NM+ST+T 0.242/0.227 | sLDA+EQ 0.266/0.305 | sLDA+EQ+T 0.274/0.312 | sLDA+ST 0.250/0.210 | sLDA+ST+T 0.225/0.234
+2026-10-29 22:53:49  TOL P05 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:55:07  TOL P06 | NM+EQ 0.167/0.219 | NM+EQ+T 0.185/0.244 | NM+ST 0.234/0.231 | NM+ST+T 0.242/0.254 | sLDA+EQ 0.230/0.248 | sLDA+EQ+T 0.217/0.237 | sLDA+ST 0.233/0.288 | sLDA+ST+T 0.259/0.290
+2026-10-29 22:55:07  TOL P06 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:57:03  TOL P07 | NM+EQ 0.296/0.263 | NM+EQ+T 0.318/0.246 | NM+ST 0.272/0.226 | NM+ST+T 0.289/0.246 | sLDA+EQ 0.268/0.238 | sLDA+EQ+T 0.268/0.255 | sLDA+ST 0.209/0.267 | sLDA+ST+T 0.209/0.267
+2026-10-29 22:57:03  TOL P07 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:57:40  TOL P08 | NM+EQ 0.264/0.250 | NM+EQ+T 0.263/0.242 | NM+ST 0.232/0.315 | NM+ST+T 0.243/0.289 | sLDA+EQ 0.275/0.277 | sLDA+EQ+T 0.271/0.277 | sLDA+ST 0.191/0.293 | sLDA+ST+T 0.234/0.313
+2026-10-29 22:57:40  TOL P08 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 22:59:05  TOL P09 | NM+EQ 0.303/0.257 | NM+EQ+T 0.311/0.260 | NM+ST 0.246/0.233 | NM+ST+T 0.285/0.246 | sLDA+EQ 0.279/0.265 | sLDA+EQ+T 0.301/0.262 | sLDA+ST 0.285/0.247 | sLDA+ST+T 0.294/0.267
+2026-10-29 22:59:05  TOL P09 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 23:00:48  TOL P10 | NM+EQ 0.216/0.286 | NM+EQ+T 0.224/0.303 | NM+ST 0.247/0.281 | NM+ST+T 0.238/0.274 | sLDA+EQ 0.262/0.291 | sLDA+EQ+T 0.278/0.304 | sLDA+ST 0.192/0.240 | sLDA+ST+T 0.230/0.209
+2026-10-29 23:00:48  TOL P10 reproduction of addendum D CORE (without / after regression): max |diff| 0.00e+00
+2026-10-29 23:00:49  reproduction check: 22 participants, max |diff| 0.00e+00
+2026-10-29 23:00:49  D-v2 SELECTED: sLDA+EQ

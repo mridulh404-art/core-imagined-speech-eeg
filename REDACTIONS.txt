@@ -1,0 +1,4 @@
+Anonymised review copy. In the files below, the author name and Windows user-folder names were replaced by <author> / <user>. Nothing else was changed. Original SHA-256 of each file before redaction:
+39aebdb7fd1692f21167aea1badfd1eb740a15928f6d8c049d169c3fe041f30a  tier2/analysis_plan_v3.txt
+8621e3c2ca05f7f94ea5e3a7a60d8ff536a8fcec455632916bc6c53314d897bd  tier2/tier2_log.txt
+03a08c2e5055d87e96544ee427cb26ef11c75fe28ef3433e6853f7c7142d3c0b  thinking_out_loud/tol_log.txt

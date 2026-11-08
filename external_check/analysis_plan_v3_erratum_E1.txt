@@ -1,0 +1,11 @@
+ERRATUM E-1 TO ANALYSIS PLAN v3 (no change to any analysis decision)
+Plan v3 sha256 (verified unchanged): 39aebdb7fd1692f21167aea1badfd1eb740a15928f6d8c049d169c3fe041f30a
+
+E1.1 Date line. Plan v3 header reads "Written %Y-%m-%d %H:%M" because of a formatting bug in the writing script
+     (doubled % escape). The true writing time, from the file system (local time, Asia/Dhaka):
+     created 2026-10-25 23:18:15 | last modified 2026-10-25 23:18:15
+E1.2 Section 10 lists "MISSING metadata.json". This was a screening summary written by the assistant, not an input to
+     any analysis step. All metadata/summary files that exist under tier2 at the time of this erratum:
+  bdc7803131de8563de03c088a8d62e4a5dd542ea8d2a6e7831ecc0a9cf113516       0.2 KB  tier2\karaone\MM05_sha256.txt
+E1.3 No dataset in plan v3 has been decoded. Plan v3 itself is not edited.
+Written 2026-10-25 23:18:57.

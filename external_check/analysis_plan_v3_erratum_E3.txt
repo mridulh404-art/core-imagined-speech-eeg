@@ -1,0 +1,31 @@
+Written 2026-10-29 12:05:06
+ERRATUM E-3 TO ANALYSIS PLAN v3 - Aguilera units, the E-2 E2.9 stop decision, FEIS version, and disclosures
+Written before any Aguilera or FEIS participant is analysed under these rules. No group statistic of any unit has been computed.
+Plan v3 39aebdb7...f30a; E-1 f48eb871...5531; E-2 f84232f7...2de. Label-free QC file: qc_aguilera_badchannels.csv (sha256 8226b8f82815f40976e3733645adcc2a0d3e8cc0944397e21cec922aa78a575f).
+
+E3.1 Aguilera units. The traditional EDF files have an empty physical-dimension field for every signal, so readers assume volts and
+     the data appear 10^6 too large (median 1-Hz-high-passed SD 8e6-1.5e7 "uV" in all 15; the E-2 E2.9 sanity check stopped the run).
+     The stored numbers are microvolts: (i) the same Smarting amplifier's XDF streams (gamified session) have the same magnitude;
+     (ii) read as microvolts, all 30 Aguilera recordings show a robust 1-40 Hz amplitude of 4.7-18.2 uV per recording (QC file);
+     (iii) the authors process the files in EEGLAB, whose native unit is microvolts. Rule: traditional EDF values x 1e-6 (volts);
+     gamified XDF values x 1e-6, stated explicitly (the XDF channel header has no unit field); any non-microvolt unit field stops.
+E3.2 E-2 E2.9 stop rule (> 1/4 of channels bad). Label-free QC of all 30 Aguilera recordings (same notch, 250 Hz, robust reference,
+     PREP criteria as the run; no labels, no decoding): 28 recordings have 1-6 of 24 channels bad; two exceed the limit:
+     traditional S03 (9 bad) and gamified S01 (8 bad). Most flags come from the correlation criterion at lateral/temporal/mastoid
+     sites (T7/T8 in 24 of 30 recordings), consistent with PREP's design for dense montages. Decision (option A, chosen by the
+     author): the preprocessing rule is NOT changed; a recording exceeding the limit is EXCLUDED. Traditional S03 and gamified S01 are
+     excluded; participants 1 and 3 remain in the Aguilera unit through their other session (E-2 E2.11). The same rule applies
+     unchanged to FEIS and KaraOne (no KaraOne recording exceeded it). Option B (switching off the correlation criterion for
+     low-density montages) was considered and rejected because it would change the preprocessing after data were seen.
+E3.3 FEIS version. Zenodo record 3369178 (named in E-2 E2.6) is the FEIS concept record; it resolves to the current version v1.1
+     (record 3554128, 2019-11-26, FEIS-v1.1.zip, md5 9e7d74253e3c14d090dd076288383a42). v1.0 is record 3369179 (2019-08-15); its own
+     description points to v1.1 ("new release following repo transfer and upload of supporting Chinese and decoded audio files").
+     v1.1 is used. Before FEIS is analysed, the 21 English full_eeg.csv files of v1.1 are compared byte-for-byte (SHA-256) with v1.0;
+     any difference is reported before FEIS decoding.
+E3.4 Disclosures (prior looks). (a) Before this erratum, Aguilera gamified participant S02 was fully processed and decoded once under
+     E-2 rules before the run was stopped (CORE 0.232, p 0.67; after virtual-EOG regression 0.225; MDM 0.267; LR_cov 0.193); that
+     output was deleted and S02 is re-run identically. S02 is not affected by E3.2 (1 bad channel). (b) KaraOne stage 1 and stage 2
+     (all 14 participants) were completed under plan v3 + E-1 + E-2 before this erratum and are unaffected by it; their per-participant
+     log lines were seen. No group statistic was computed. (c) The E3.2 decision was taken from the label-free QC table only.
+E3.5 Implementation: the run script is patched in exactly these places (units, explicit microvolts for XDF, exclusion instead of stop,
+     E-3 hash check); the patch prints the script's SHA-256 before and after.

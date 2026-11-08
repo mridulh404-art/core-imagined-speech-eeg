@@ -1,0 +1,57 @@
+plan v4 stage 3 start (versions verified) | code sha256 35605a795d666b9a62fa98abe35f454578f4d2a43f3ee9c906e53f708cd161af
+
+====================================================================================================
+PLAN v4 CONFIRMATORY RESULT  (N = 15 analysed: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15])
+====================================================================================================
+H1 CORE v2 after eye+muscle regression vs chance: mean 0.2581 (chance 0.20), 14/15 above, group permutation p = 0.0010 -> REJECTED (above chance)
+H2 CORE v2 minus CORE v1 (after regression): mean +0.0272, 10/15 positive, exact sign-flip p = 0.0797 -> not rejected
+H3 CORE v2 (no regression) vs competitors, exact sign-flip, Holm over 4  [NOT TESTED - H2 not rejected; shown descriptively]:
+    competitor  CORE2_minus  CORE2_better  p_one_sided  p_holm
+           MDM       0.0216            11       0.1078  0.2156
+        LR_cov       0.0005             7       0.4807  0.4807
+        EEGNet       0.0746            14       0.0002  0.0010
+ShallowConvNet       0.0638            14       0.0003  0.0010
+
+DECISION (plan v4 6.5): CORE v2 confirmed above chance: True | better than CORE v1: False | CORE v2 wins: False
+
+PREVALENCE (Allefeld 2016, reported only)
+   CORE2_noCR  p_global 0.0000 gamma0 0.662
+   CORE2_CR    p_global 0.1357 gamma0 not rejected
+
+DESCRIPTIVE (mean balanced accuracy, chance 0.20): primary split | stratified 5-fold sensitivity
+         model  primary  above  strat5
+      CORE1_CR   0.2310     10  0.2378
+  CORE1_CR_emg   0.2352     10  0.2406
+  CORE1_CR_eog   0.2537     13  0.2422
+    CORE1_noCR   0.2742     13  0.2755
+    CORE1_sham   0.2524     13  0.2591
+      CORE2_CR   0.2581     14  0.2552
+  CORE2_CR_emg   0.2736     14  0.2765
+  CORE2_CR_eog   0.2854     14  0.2689
+    CORE2_noCR   0.2971     15  0.2932
+    CORE2_sham   0.2967     15  0.2858
+        EEGNet   0.2224      9     NaN
+        LR_cov   0.2965     15  0.2963
+           MDM   0.2755     14  0.2673
+ShallowConvNet   0.2333     14     NaN
+        vEMG12   0.2976     15  0.2873
+        vEOG22   0.2720     15  0.2621
+
+JOIN CHECK (plan v4 3.7, label-free)
+ S  join_step_ratio  rel_power_0p5_2Hz  rel_power_45_100Hz edf_padding_samples_dropped
+ 1            4.667              0.611               0.144              [92, 186, 186]
+ 2            7.316              0.323               0.066              [92, 186, 186]
+ 3            4.305              0.304               0.379              [92, 186, 186]
+ 4            9.515              0.499               0.164              [92, 186, 186]
+ 5            4.356              0.146               0.162              [92, 186, 186]
+ 6            6.250              0.508               0.157              [92, 186, 186]
+ 7            5.158              0.347               0.138              [92, 186, 186]
+ 8           10.005              0.652               0.223              [92, 186, 186]
+ 9            3.030              0.337               0.335              [92, 186, 186]
+10           12.886              0.796               0.079              [92, 186, 186]
+11            3.667              0.797               0.052              [92, 186, 186]
+12            3.236              0.369               0.344              [92, 186, 186]
+13           12.639              0.949               0.028              [92, 186, 186]
+14           10.364              0.753               0.065              [92, 186, 186]
+15            9.528              0.746               0.054              [92, 186, 186]
+plan v4 stage 3 finished

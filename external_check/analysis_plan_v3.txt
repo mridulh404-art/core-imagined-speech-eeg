@@ -1,0 +1,88 @@
+ANALYSIS PLAN v3 - TIER 2 EXPLORATORY EXTERNAL VALIDATION OF THE FROZEN CORE MODEL
+Project: society of feature buildings, EEG imagined/inner speech decoding
+Author: <author>. Written %Y-%m-%d %H:%M, BEFORE any decoding of the datasets below.
+
+0. STATUS
+0.1 Tier 1 (confirmatory, original criteria) is empty: BCI2020 Track 3 data not public; Cueless has no licence;
+    Chisco N=5; KaraOne and FEIS fail Tier 1 criteria; Aguilera fails criterion 4.
+0.2 This plan is Tier 2: exploratory external validation. No confirmatory claim can follow from it.
+0.3 Development datasets (robot maze Zenodo 14645653; Thinking out loud ds003626) are NOT used here.
+
+1. DATASETS AND ANALYSIS UNITS
+1.1 Aguilera traditional (session 1, EDF): 15 participants, 4 words, chance 0.25. First trial (black dummy) dropped.
+    Window 7.0-9.8 s after trial onset (repetitions 2 and 3, no beep). Stratified 5-fold within session.
+1.2 Aguilera gamified (session 2, XDF, read with tier2/tools/moabb_xdf.py pinned to MOABB commit
+    a7175ed49b98981ce0f827442e5b3c6b6b4fb970): 15 participants, 4 words, chance 0.25. Window 0-1.4 s after word marker.
+    Leave-one-maze-out (3 folds). Channel order from the XDF header (Fp1 Fp2 F3 F4 C3 C4 P3 P4 O1 O2 F7 F8 T7 T8 P7 P8
+    Fz Cz Pz M1 M2 AFz CPz POz), matching the authors' chanlocs; MOABB order mislabels channels 20-24.
+1.3 FEIS (Zenodo, ODC-BY): 21 participants, 16 phonemes, chance 0.0625, 5 s thinking epochs, 256 Hz, 14 channels.
+    Stratified 5-fold.
+1.4 KaraOne (academic non-profit licence; cite Zhao & Rudzicz 2015 ICASSP): up to 14 participants, 11 prompts,
+    chance 1/11. Epochs from epoch_inds.mat thinking_inds. 62 scalp EEG channels (M1, M2, EKG, EMG, Trigger dropped;
+    the EMG channel holds colour sensors). Real EOG = VEO, HEO. Data resampled 1000 -> 500 Hz (MNE polyphase).
+    Stratified 5-fold.
+1.5 Aguilera traditional and gamified are the same people: for combined statistics they are averaged per participant
+    into one unit "Aguilera". Combined units: Aguilera (15), FEIS (21), KaraOne (<=14).
+1.6 Sensitivity: contiguous (time-ordered) 5-fold instead of stratified, for every stratified unit (Lemm et al. 2011).
+
+2. TRIAL AND PARTICIPANT INCLUSION (fixed before decoding)
+2.1 Aguilera gamified errors from error_quantification.xlsx: "I - Incorrect word" and "D - Vocalized before cue"
+    are always excluded. "No word" trials are INCLUDED in the primary analysis; excluding them is a sensitivity analysis.
+    Integrity: the Expected sequence in the sheet must equal the marker sequence, otherwise the participant is excluded.
+2.2 KaraOne labels: trial k = labels.txt[k], accepted only if len(labels) = len(thinking_inds) and the labels agree with
+    the presented order file (<ID>_p.txt) allowing for lost trials; otherwise the participant is excluded.
+2.3 Every participant must have >= 5 usable trials per class after cleaning; otherwise excluded.
+2.4 All archives SHA-256 logged; every exclusion is reported with its reason.
+
+3. FROZEN MODELS (no tuning on these data)
+3.1 CORE: 7 equal-vote buildings (theta, alpha, lowbeta, highbeta, cov, wavelet, stats), exactly as plan v1/v2.
+3.2 Competitors: MDM, LR_cov, EEGNet, ShallowConvNet with robot addendum A/B hyperparameters. Also reported: ALL.
+3.3 Non-brain controls: vEOG22 (all units), rEOG22 (KaraOne).
+3.4 Virtual EOG (addendum D): vH = F8 - F7; vV = (Fp1 + Fp2)/2 (Aguilera, KaraOne FP1/FP2), (AF3 + AF4)/2 (FEIS).
+
+4. PREPROCESSING
+4.1 Addendum D common protocol unchanged.
+4.2 Disclosed deviation: FEIS (14 ch) and Aguilera (24 ch) run PREP with RANSAC off (RANSAC needs a dense montage);
+    ICLabel on low-density montages is flagged as less reliable.
+
+5. STATISTICS (MOABB meta-analysis, Jayaram & Barachant 2018)
+5.1 Per participant: balanced accuracy; null from 1000 label permutations within folds.
+5.2 S1 CORE vs chance: per unit, group permutation test (mean of participant nulls); combined by Stouffer, weights sqrt(N).
+5.3 S2 CORE vs each competitor (MDM, LR_cov, EEGNet, ShallowConvNet): per unit one-sided paired permutation test;
+    Stouffer combination weighted by sqrt(N); Holm over the 4 comparisons.
+5.4 S3 CORE after fold-wise virtual-EOG regression (D-H1) plus sham regression (rows shuffled within session);
+    real minus sham reported.
+5.5 S4 prevalence inference (Allefeld et al. 2016), minimum statistic, alpha 0.05.
+5.6 KaraOne: virtual vs real EOG validation as addendum D6.
+
+6. DECISION RULE FOR "CORE WINS" (fixed now)
+CORE wins only if ALL hold: (a) Holm-adjusted combined p < 0.05 against all 4 competitors; (b) CORE minus competitor is
+positive in every unit; (c) S3 combined p < 0.05. Otherwise results are reported as they are. Even a full win is
+"exploratory, suggestive"; a confirmatory claim needs new, independent data.
+
+7. POWER (stated before running)
+Total N about 50. Required N from the noncentral-t power analysis: vs MDM 23, vs EEGNet/ShallowConvNet 44, vs LR_cov 103.
+A non-significant result vs LR_cov is therefore inconclusive, not evidence of equivalence.
+
+8. DISCLOSED DEVIATIONS AND PRIOR LOOKS
+8.1 Five raw FEIS sample rows were printed during screening (no decoding).
+8.2 MM05 metadata (file list, channels, epoch_inds, label counts) inspected; no decoding.
+8.3 Aguilera channel order taken from the XDF header, not MOABB.
+8.4 Earlier mis-statements corrected: Aguilera has 10 (traditional) / 30 (gamified) trials per class, not 60;
+    KaraOne trials per prompt vary by participant (most 12, MM05 15).
+
+9. INTERPRETATION LIMITS
+9.1 Visual/stimulus confounds: Aguilera traditional shows the written word; gamified shows a direction arrow;
+    KaraOne thinking starts ~60 ms after a 2 s articulator-positioning period (prompt-specific posture), which no
+    recorded sensor can control.
+9.2 Above-chance decoding is not proof of inner-speech decoding.
+9.3 KaraOne page states no ethics approval; ethics is taken from the published paper and this is reported.
+
+10. FROZEN DEPENDENCIES (SHA-256 at time of writing)
+  c2ba86bc1074543d022b2a48c427af4149b344f87faba2e2248f3a5a09d7361c  robot_speech\analysis_plan_v1.txt
+  4deff7a6b8b20615437550d866f0f3b277e4b14aecaeb827c16f99c3b1535a9f  thinking_out_loud\analysis_plan_v2.txt
+  c8e4afdc49c80f72177671a01299d7e28e8dec8669951e0baa26a7aed4440f0d  thinking_out_loud\analysis_plan_v2_addendum_C.txt
+  35f594345c8eb29ef38541f21259a7df65239a9923bb1d0733adfcaf0c1cf8ca  thinking_out_loud\analysis_plan_v2_addendum_C1.txt
+  d95f2ee55cade0c0d0d47537224b81548cbe9d73c7fdfa0f4e4ea1f628864b47  addendum_D_common_protocol.txt
+  ab5334a4fa050f39fdc9360f6eb27a6338884df6428e880e0de7021246c91d80  tier2\tools\moabb_xdf.py
+  MISSING  metadata.json

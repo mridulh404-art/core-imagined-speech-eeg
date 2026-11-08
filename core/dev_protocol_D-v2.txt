@@ -1,0 +1,14 @@
+DEVELOPMENT PROTOCOL D-v2 - building CORE v2 on development data only
+Written 2026-10-29 22:36:29, after plan v3 (Tier 2) was completed; approved by the author before any variant was computed.
+Data: robot maze silent speech (all participants with cleaned epochs) and Thinking out loud inner speech (10 participants), existing
+cleaned epochs and virtual-EOG features (addendum D); folds as before (robot: leave-one-block-out within mode; TOL: leave-one-session-out);
+balanced accuracy. Tier 2 data (Aguilera, KaraOne, FEIS) are NOT used for any choice.
+Candidates: three binary changes, 8 variants (all reported):
+ C1 per-building classifier: nearest class mean (current) | shrinkage LDA (Ledoit-Wolf, automatic shrinkage, no tuning) [Blankertz et al. 2011]
+ C2 vote combination: equal average (current) | stacked logistic regression on the buildings' log-probabilities, fitted by inner 5-fold
+    CV within the training folds only [Wolpert 1992]
+ C3 temporal building: absent (current) | present - waveform low-passed below 12 Hz, decimated, shrinkage LDA [Blankertz et al. 2011]
+Selection (fixed): highest mean of (accuracy - chance) AFTER fold-wise virtual-EOG regression, averaged over the two development
+datasets; must exceed current CORE on that score; within 0.005 the simpler variant wins. No other changes, no band or hyperparameter
+tuning. The selected variant is frozen as CORE v2 (code SHA-256 recorded), run once exploratorily on the already-analysed Tier 2 data,
+and tested confirmatorily only on new data under a separate pre-registration (plan v4).

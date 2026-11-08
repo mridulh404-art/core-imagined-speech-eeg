@@ -1,0 +1,73 @@
+{
+ "subject": 6,
+ "excluded": false,
+ "excluded_primary": false,
+ "sd_uV": 17.07813966547578,
+ "mains": [
+  60.0
+ ],
+ "ratios": {
+  "50": 1.0041828193681788,
+  "60": 183.98915752394058,
+  "100": 1.0532835248335275,
+  "120": 1.141676114689989
+ },
+ "bad_channels": [
+  "C5",
+  "F5",
+  "FC5",
+  "FT7",
+  "FT8",
+  "Fp1",
+  "Fp2",
+  "T7",
+  "T8",
+  "TP7"
+ ],
+ "n_comp": 53,
+ "expected": 53,
+ "mne_rank": 53,
+ "gap": 59,
+ "ica_iterations": 79,
+ "ica_converged": true,
+ "ica_warnings": [
+  "The data has not been high-pass filtered. For good ICA performance, it should be high-pass filtered (e.g., with a 1.0 Hz lower bound) before fitting ICA."
+ ],
+ "ar1_set_aside": 123,
+ "eye_ics": [
+  0,
+  2,
+  6,
+  9,
+  28,
+  29,
+  34,
+  39
+ ],
+ "rejected": 20,
+ "of": 400,
+ "kept_per_label": {
+  "Hello": 76,
+  "Help me": 74,
+  "Stop": 76,
+  "Thank you": 75,
+  "Yes": 79
+ },
+ "kept_per_label_test": {
+  "Hello": 20,
+  "Help me": 19,
+  "Stop": 19,
+  "Thank you": 20,
+  "Yes": 20
+ },
+ "join_check": {
+  "join_step_ratio": 6.249999999999998,
+  "rel_power_0p5_2Hz": 0.5079874248451544,
+  "rel_power_45_100Hz": 0.15746934071410393,
+  "edf_padding_samples_dropped": [
+   92,
+   186,
+   186
+  ]
+ }
+}

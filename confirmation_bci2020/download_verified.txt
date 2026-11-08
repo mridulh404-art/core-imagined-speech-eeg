@@ -1,0 +1,2 @@
+plan v4 edae2faf7de1f13e361f2a3f77d2bba12b456e31901da81f8ccb35c6216ab368
+all 135 files of Appendix A verified (size + SHA-256), 613396380 bytes, 2026-10-30 17:10

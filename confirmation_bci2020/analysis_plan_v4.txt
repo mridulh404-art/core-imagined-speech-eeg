@@ -1,0 +1,209 @@
+ANALYSIS PLAN v4 - CONFIRMATORY TEST OF THE FROZEN CORE v2 ON NEW DATA (BCI Competition 2020, Track 3)
+Written 2026-10-30, BEFORE any EEG signal of this dataset was downloaded or opened.
+
+0. STATUS AND DISCLOSURES
+0.1 Confirmatory. All models, features, pipeline, folds, controls, tests and decision rules are fixed here. Any later change is an
+    erratum (E4-x) written before the affected step is run, with its reason, and is reported.
+0.2 Seen before writing: the dataset's metadata only (README.md, dataset_description.json, participants.tsv, channels.tsv,
+    eeg.json, events.tsv, code/bcic2020-3.py at NEMAR nm000113 commit 6ad046e628cc502f25afe4059b886c00447b06c7) and the
+    publications in section 9. No EEG sample of this dataset has been seen by us.
+0.3 Known from the literature before writing (reason for the EMG control in 5.2): a 2026 leakage-controlled analysis
+    (arXiv 2610.20954) reported within-person band-power decoding of about 0.31 (chance 0.20) on this dataset, concentrated at
+    30-45 Hz and judged likely muscle-related.
+0.4 CORE v2 was chosen on development data (protocol D-v2, sha256 47eafd61...598e) and run exploratorily on Tier 2 (plan v3 data).
+    This dataset was used in neither.
+
+1. FROZEN MODELS
+1.1 CORE v2: exactly as core_v2_freeze.txt (sha256 016d95e3fb2cc238830e28e7687f4e561416eecb170a56f58f3d001d81a2bc51), code
+    taken from dev_v2.py (sha256 96717ff748daa4c8982bcd1c2d3b9741f93d8cd4009eb1c9b0c8f65fa51aba67): 7 buildings (theta, alpha,
+    lowbeta, highbeta, cov, wavelet, stats), frozen features, per-building Ledoit-Wolf shrinkage LDA, equal-vote average of
+    probabilities.
+1.2 CORE v1: the plan v3 CORE (nearest normalised class mean, equal vote), same code (dev_v2 'NM' + 'EQ').
+1.3 Competitors exactly as plan v3: MDM (Riemannian, OAS covariance building), LR_cov (logistic regression on tangent space),
+    EEGNet-8,2 and ShallowConvNet per addendum B (braindecode 1.8.1, torch 2.13.0, skorch 1.4.0, seeds 42-46, early stopping on
+    20% of training trials, patience 30, max 300 epochs).
+1.4 Software versions as plan v3 (mne 1.12.1, pyprep 0.9.0, mne-icalabel 0.10.0, autoreject 0.5.1); the run stops if they differ.
+
+2. DATA
+2.1 Source: NEMAR nm000113 (BIDS conversion of BCI Competition 2020 Track 3), git commit
+    6ad046e628cc502f25afe4059b886c00447b06c7. Files from https://nemar.s3.us-east-2.amazonaws.com/nm000113/objects/<path> (EDF)
+    and https://raw.githubusercontent.com/nemarDatasets/nm000113/<commit>/<path> (TSV). Each file is accepted only if its size and
+    SHA-256 equal the manifest in Appendix A; otherwise the run stops.
+2.2 Participants: all 15 (sub-01..sub-15). Classes: Hello, Help me, Stop, Thank you, Yes (chance 0.20).
+2.3 Trials: per participant run-00 (300), run-01 (50), run-02 (50) = 400 trials, 80 per class; labels from events.tsv
+    (trial_type). Each trial is a stored epoch of 3.10546875 s (795 samples at 256 Hz); the epochs are stored back to back.
+2.4 Units: EDF in volts (BIDS conversion multiplied by 1e-6). The plan v3 unit check (median SD of 1 Hz high-passed EEG between
+    1 and 200 microvolts) applies unchanged.
+2.5 Exclusions (plan v3 / E-3 / E-6 rules, unchanged): recording with more than 1/4 of channels bad -> participant excluded;
+    robust-reference 'TooManyBad' failure -> excluded; fewer than 5 kept trials in any class after autoreject -> excluded.
+    Added because the primary split has a separate test set: fewer than 5 kept trials of any class in the test set (runs 01+02)
+    -> excluded from primary analyses. No other exclusion is allowed.
+
+3. PREPROCESSING - plan v3 + E-1..E-6, with the following rules for data stored as back-to-back epochs (stated generally:
+   they apply to any dataset delivered only as epochs)
+3.1 The three runs of a participant are concatenated in run order (00, 01, 02) and processed together, as one recording.
+3.2 No filter, notch or resampling may cross an epoch join, because adjacent stored epochs are unrelated trials (released order
+    is shuffled) and a filter crossing a join would mix trials. Therefore every filter, notch filter and the resampling
+    256 -> 250 Hz are applied to each stored epoch separately (MNE, same filter settings as plan v3, padding 'reflect_limited').
+    After resampling each epoch has 776 samples (3.104 s); this is the analysis window (0 to 3.104 s from epoch start).
+3.3 Mains: plan v3 measured rule (ratio > 2, 50/60 Hz and first harmonic), computed on the concatenated data.
+3.4 PREP robust reference and NoisyChannels (PSD criterion off, RANSAC off: RANSAC is used only for KaraOne in plan v3; here it
+    is off because the dataset has no special reason for it - fixed now): run on the concatenation of the per-epoch-filtered
+    epochs. Their internal trend removal crosses joins; this affects only bad-channel detection and the reference estimate,
+    not the output data, and is accepted and reported.
+3.5 ICA: Picard extended, max 3000 iterations, number of components by the plan v3 rule; fitted on the stored epochs
+    (0 to 3.104 s; plan v3 used -0.5 s to window end, which does not exist here) kept by autoreject pass 1, on the
+    1-100 Hz average-referenced version (per-epoch filtering, 3.2). ICLabel eye components removed. High-frequency limit: at
+    250 Hz the Nyquist is 125 Hz, so 100 Hz is valid.
+3.6 Analysis epochs: 0.5-100 Hz (per epoch), average reference, eye ICs removed, autoreject (plan v3 settings).
+3.7 Label-free join check (reported, does not change the pipeline): for each recording, median |first difference| at the 399
+    joins divided by the median |first difference| inside epochs, and the 0.5-2 Hz and 45-100 Hz power of the raw data, to
+    describe whether the organisers had filtered the data. Labels are not read for this check.
+
+4. FOLDS
+4.1 Primary: train on run-00 (300 trials), test on runs 01+02 together (100 trials). This is the organisers' partition. Reason:
+    each auditory cue was followed by 4 imaginations of the same phrase; with random folds these near-identical repeats fall in
+    both training and test sets and inflate accuracy. Limitation (stated now): the organisers do not document how trials were
+    assigned to runs; if repeats were split across runs, leakage is reduced but not excluded.
+4.2 Sensitivity: plan v3 stratified 5-fold over all 400 trials (shuffle, seed 42), all analyses otherwise identical.
+4.3 Deep nets: same primary split; early-stopping set = stratified 20% of run-00 (seed per addendum B).
+
+5. CONFOUND CONTROLS (fold-wise, fitted on training trials only, exactly as addendum D / plan v3)
+5.1 Virtual EOG (vEOG22): horizontal F8 - F7, vertical (Fp1 + Fp2)/2, from stage-1 data (after robust reference and
+    interpolation, before ICA). Plan v3 subtracts a pre-stimulus baseline (-1.0 to -0.5 s); in stored epochs the preceding
+    samples belong to another trial, so the baseline is the mean of the same epoch (0 to 3.104 s). Features as plan v3
+    (4 segment means + ExG features, 22 per trial).
+5.2 Virtual EMG (vEMG12): log multitaper power (same multitaper settings as the frozen features) in 30-45 Hz and 55-100 Hz on
+    FT9, FT10, T7, T8, TP9, TP10 (sites over temporalis/masseter), from the cleaned analysis epochs: 12 per trial.
+5.3 Regressions of every CORE building (z-scored on training trials, OLS on training trials with intercept, applied to test):
+    'CR' = vEOG22 + vEMG12 together (34 regressors) - PRIMARY for H1 and H2;
+    'CR_eog' = vEOG22 only; 'CR_emg' = vEMG12 only; 'sham' = vEOG22 + vEMG12 rows permuted within each fold group
+    (plan v3 sham construction, seed 42 + 1000 k).
+5.4 Control decoders (descriptive): logistic regression on vEOG22 alone and on vEMG12 alone (plan v3 settings).
+
+6. STATISTICS (per participant: balanced accuracy on the test set)
+6.1 Participant null: 1000 label permutations within each fold group (run-00 / runs 01+02), seed 42, plan v3 sequence;
+    p = (1 + #null >= observed) / 1001.
+6.2 Group tests (one unit, N up to 15):
+    H1: CORE v2 after regression 'CR' above chance - group permutation test (mean of participant nulls, plan v3 group_perm).
+    H2: CORE v2 'CR' minus CORE v1 'CR' > 0 - exact one-sided paired sign-flip test (all 2^N sign patterns).
+    H3: CORE v2 without regression minus each competitor > 0 (MDM, LR_cov, EEGNet, ShallowConvNet; competitors have no
+        regression, as plan v3 S2) - exact one-sided sign-flip, Holm over the 4.
+6.3 Error control: fixed sequence. H1 at alpha 0.05; H2 tested only if H1 is rejected, at alpha 0.05; H3 tested only if H2 is
+    rejected, Holm at family alpha 0.05.
+6.4 Prevalence (Allefeld et al. 2016) for CORE v2 'noCR' and 'CR': reported, not part of the decision.
+6.5 Decision: "CORE v2 confirmed above chance" = H1 rejected. "CORE v2 better than CORE v1" = H1 and H2 rejected.
+    "CORE v2 wins" = H1, H2 and all 4 Holm-adjusted H3 tests rejected with positive mean differences.
+6.6 Power (stated now): with N = 15 a one-sided paired test at alpha 0.05 has 80% power only for a standardised effect
+    d_z of about 0.68 or larger (noncentral t approximation). A non-rejection is reported as "not shown", never as "no effect".
+6.7 Reported in addition (no decision): 'noCR', 'CR_eog', 'CR_emg', 'sham'; control decoders; the 4.2 sensitivity; the 3.7
+    join check; per-participant tables; ICA/autoreject/bad-channel logs.
+
+7. RUN ORDER
+7.1 Freeze this plan (SHA-256). 7.2 Download and verify Appendix A. 7.3 Write the code; test it on synthetic data in the same
+    format; the code verifies this plan's SHA and the CORE v2 freeze record and stops on any mismatch. 7.4 Run stage 1
+    (preprocessing, CORE v1/v2, MDM, LR_cov), then stage 2 (deep nets), then statistics, once. 7.5 Any problem that needs a
+    decision -> erratum before re-running the affected step.
+
+8. LIMITATIONS (stated now)
+No real EOG or EMG channels; vEOG/vEMG are approximations. Single dataset, N = 15. Shuffled epoch order prevents a check of
+temporal adjacency. Organiser preprocessing undocumented.
+
+9. REFERENCES
+2020 International BCI Competition review, Front. Hum. Neurosci. 2022, doi 10.3389/fnhum.2022.898300.
+NEMAR nm000113, doi 10.82901/nemar.nm000113.
+Cross-subject decoding of imagined speech from scalp EEG: a leakage-controlled evaluation on three public corpora, arXiv 2610.20954.
+Allefeld, Goergen, Haynes 2016, NeuroImage 141:378-392 (prevalence inference).
+
+APPENDIX A - FILE MANIFEST (sha256  size_bytes  path; commit 6ad046e628cc502f25afe4059b886c00447b06c7)
+e27049c777a085f8f1bbbc18812037624175a6270193cd3b6322f9f3ef32b6d0  30595816  sub-01/eeg/sub-01_task-imaginedSpeech_run-00_eeg.edf
+0d3f88839cacaf85acf8971bc7c824f426386f6920121cfee76c123c6579fa4f  5135568  sub-01/eeg/sub-01_task-imaginedSpeech_run-01_eeg.edf
+35e475cff48af4a3cea873f62678898fcd1f746b842a51a881a5b95c65cffee0  5135568  sub-01/eeg/sub-01_task-imaginedSpeech_run-02_eeg.edf
+890a6bf0566e8e9a59f204983e45af210d933dcbd6ab22d915334a7ee86cee9e  30595816  sub-02/eeg/sub-02_task-imaginedSpeech_run-00_eeg.edf
+14786e3cadd7a0320b622b32968fe9c90aec92021c568f93acb49378e2a34c8b  5135568  sub-02/eeg/sub-02_task-imaginedSpeech_run-01_eeg.edf
+5d4d7d70dbc4494f53561aca6e530c1f653b90877a899e13b5c6c313f653dfb1  5135568  sub-02/eeg/sub-02_task-imaginedSpeech_run-02_eeg.edf
+90ced921ba2077af196b05c2c5601e8f00251184526e448a8cab5eb1e3429721  30595816  sub-03/eeg/sub-03_task-imaginedSpeech_run-00_eeg.edf
+bd7381130020b3cae4f517d172b14473ec468f6c26afa7b9d9d4f2346c409306  5135568  sub-03/eeg/sub-03_task-imaginedSpeech_run-01_eeg.edf
+899f2159e50947442c36093b94fe52e18b0c7f0d9dd7321156e3764ec58bd833  5135568  sub-03/eeg/sub-03_task-imaginedSpeech_run-02_eeg.edf
+44568b0de7832c8c4b4f51f4470ba1a74fde9248baf913d5f7d24245d2e9c42b  30595816  sub-04/eeg/sub-04_task-imaginedSpeech_run-00_eeg.edf
+6928b6341defac8e4d1c58d78fa33cfa2a73f2383b3d5bf2cd2df2e5b0282b83  5135568  sub-04/eeg/sub-04_task-imaginedSpeech_run-01_eeg.edf
+f8e892eff3aa0661b1820235d740950c54c3896418d219ec998dec4e7d37d90a  5135568  sub-04/eeg/sub-04_task-imaginedSpeech_run-02_eeg.edf
+dcf3e4a7bb97b406d87ccdf58d40345f3b693f74aea836425999b9e16c1e9597  30595816  sub-05/eeg/sub-05_task-imaginedSpeech_run-00_eeg.edf
+54ee377ee48ceb5e3a8373cc9a2add8e7cf698745a8d25809e18a6d00c2ab9a8  5135568  sub-05/eeg/sub-05_task-imaginedSpeech_run-01_eeg.edf
+1022d7a4d7b8fdc8af70b8c16f9aff5264abd0fa0c37bf792ae7bb82c50b3396  5135568  sub-05/eeg/sub-05_task-imaginedSpeech_run-02_eeg.edf
+e4b71e0d61023ca9d0844d592dcb39e0e6883f6ab0d2787a7bc452c92537c54f  30595816  sub-06/eeg/sub-06_task-imaginedSpeech_run-00_eeg.edf
+b9bd55b8ea461c2793d6df9e482123c4c6c54c1613b9a928857bde4861ab34d6  5135568  sub-06/eeg/sub-06_task-imaginedSpeech_run-01_eeg.edf
+f9ab689c01eb3fd9c42f31b11594233b74d755ce6fdc10063a02dded8eeff12b  5135568  sub-06/eeg/sub-06_task-imaginedSpeech_run-02_eeg.edf
+8671a2a7e6d33f530ff66f57744de18839be13e925687383658367aa70de8ca7  30595816  sub-07/eeg/sub-07_task-imaginedSpeech_run-00_eeg.edf
+f91ded49b55bb0c140d1cc0d7550999586d98ba1c2a703a6a2082ae5ddb5823f  5135568  sub-07/eeg/sub-07_task-imaginedSpeech_run-01_eeg.edf
+7b0840026f11c444e4ec7570d71398531eabaf7ef79f198595d7e2250f35b914  5135568  sub-07/eeg/sub-07_task-imaginedSpeech_run-02_eeg.edf
+2cb60f770b63d78ba0b7a4ccf50455679b0ed477911034d62500c4fe9766be0e  30595816  sub-08/eeg/sub-08_task-imaginedSpeech_run-00_eeg.edf
+f53f2e56e265d2264681b1f5f1d5f6a5704f9ea5f55a753f935e9f49b480086b  5135568  sub-08/eeg/sub-08_task-imaginedSpeech_run-01_eeg.edf
+f8b099405a3072f0b971b9f5104c20d824da9b25b9c1ac61b9240cc9e6122895  5135568  sub-08/eeg/sub-08_task-imaginedSpeech_run-02_eeg.edf
+031db5660f75bf02a7f518c8c37afa8b423832183bb165971561217fb9e7570d  30595816  sub-09/eeg/sub-09_task-imaginedSpeech_run-00_eeg.edf
+68a75cf7e57e3201d63adb917e98f8e4a9fd08a731fa27622794dd337110f459  5135568  sub-09/eeg/sub-09_task-imaginedSpeech_run-01_eeg.edf
+0bdab058bd4fbcbd2b81549f847b514994b482fdb76928c7f11e673223eeeadb  5135568  sub-09/eeg/sub-09_task-imaginedSpeech_run-02_eeg.edf
+64dffe6b255a3a1eee5816a189617a3a50665468daec7f625d374295509412b4  30595816  sub-10/eeg/sub-10_task-imaginedSpeech_run-00_eeg.edf
+42253e8ec34163f3bebee756398d8012ded186b81a1aa979708be8cf489bb5ba  5135568  sub-10/eeg/sub-10_task-imaginedSpeech_run-01_eeg.edf
+94cc5205d74d4f0fdafd19bfb1d665c95f5ab83409f4f90355ad0cfe0f5f2c90  5135568  sub-10/eeg/sub-10_task-imaginedSpeech_run-02_eeg.edf
+28d475907ccd6ab46b35acd3feb91f2d244c41a1118f8bc234dc5c5f9c3ce75b  30595816  sub-11/eeg/sub-11_task-imaginedSpeech_run-00_eeg.edf
+7fc8e6a3462485fd4c628bd5402aaa5ea033bd79a80c3e0e5db4a5dc7f2633f4  5135568  sub-11/eeg/sub-11_task-imaginedSpeech_run-01_eeg.edf
+e2db40ed979fb9476ca2572b2dde4e12e435c98f046bbf1d354eb19662000593  5135568  sub-11/eeg/sub-11_task-imaginedSpeech_run-02_eeg.edf
+c977daa9c4328de888c60821ea432d2c4ff3985bdee16f4b5bfc8d5906005f40  30595816  sub-12/eeg/sub-12_task-imaginedSpeech_run-00_eeg.edf
+ec7acbda788367a975a43411fdc9d52f69d30445039e1511dc6b3c97dff01e10  5135568  sub-12/eeg/sub-12_task-imaginedSpeech_run-01_eeg.edf
+29f704eeb7ffd46125e737f13b57f85de2940c53646ef50973d4b5c9f16836d3  5135568  sub-12/eeg/sub-12_task-imaginedSpeech_run-02_eeg.edf
+e16aa687054b5eb2d3a3ace6157270c87564488d526da952a69a625c68850fcf  30595816  sub-13/eeg/sub-13_task-imaginedSpeech_run-00_eeg.edf
+3162ff59df9102b14b8b4a84c664951b1005765e51c3abab6f2ece887cebced1  5135568  sub-13/eeg/sub-13_task-imaginedSpeech_run-01_eeg.edf
+c86f27d7c12b1d1e74b87c9d5e20af812bf283c2836fde59643320d361014c7e  5135568  sub-13/eeg/sub-13_task-imaginedSpeech_run-02_eeg.edf
+69e95804858239b09b5d5a9a986358adb636208f6a6c02b636788a637c11d49b  30595816  sub-14/eeg/sub-14_task-imaginedSpeech_run-00_eeg.edf
+6b70a4a348ca264dc42900ad592c4ff3b2f752585b1fb97291dd736183022720  5135568  sub-14/eeg/sub-14_task-imaginedSpeech_run-01_eeg.edf
+a122199d321c63101307bb6ede1edb41c32fe65a8beafbb880ca9a5f83a656bc  5135568  sub-14/eeg/sub-14_task-imaginedSpeech_run-02_eeg.edf
+a00fe0cd8a974f165a06dbb01b42683b381f03bf828a7eca1ecd67c6ea16d177  30595816  sub-15/eeg/sub-15_task-imaginedSpeech_run-00_eeg.edf
+12ae89ee2e2b0bc165b1759bba31c6a426d0d9fd9d0d76c5a45ef886596f35d7  5135568  sub-15/eeg/sub-15_task-imaginedSpeech_run-01_eeg.edf
+c147de681e0a5aae2134aef1bb658bfab8f2cdf9c16c96a1eb1f72112ecbe0b2  5135568  sub-15/eeg/sub-15_task-imaginedSpeech_run-02_eeg.edf
+4f74bb523015bdee9d8dc3e77dfe600588d928878da45b2be5afd4092c6256ad  11442  sub-01/eeg/sub-01_task-imaginedSpeech_run-00_events.tsv
+3ddf46d11b6ff260eec35dc3529894ba5096b69a44397983b493bfe30a45a352  1865  sub-01/eeg/sub-01_task-imaginedSpeech_run-01_events.tsv
+9c99664c03510b0bcdbb82a5a46b2e5d16b1160016f39d8a0eacb47c96c0b069  1865  sub-01/eeg/sub-01_task-imaginedSpeech_run-02_events.tsv
+4f1d305ee71e01ccbc1a3e502ea63d268364c4a1819cbdaa408cb99154ce48e1  11442  sub-02/eeg/sub-02_task-imaginedSpeech_run-00_events.tsv
+61e033e168f9578dae002fb2a3c28b4f8298494f11e2e5985a3d4be945637912  1865  sub-02/eeg/sub-02_task-imaginedSpeech_run-01_events.tsv
+be7eae3e3c0a63440f69d520e4788abd4f26afa5c0e3fff9c72d1793c766bc41  1865  sub-02/eeg/sub-02_task-imaginedSpeech_run-02_events.tsv
+baa1b1c10fe606edf53380deb75d9fffffc43ebf3e5d77aa96510c54d402b746  11442  sub-03/eeg/sub-03_task-imaginedSpeech_run-00_events.tsv
+58e1984e01db4b25d842c496736d60dd0c6d8c447101bb784818dd36e2353098  1865  sub-03/eeg/sub-03_task-imaginedSpeech_run-01_events.tsv
+ab6dc3cb0edd28e52f6fd5b875f8c6fc6a2741b9d9b2dde379c251bef362d818  1865  sub-03/eeg/sub-03_task-imaginedSpeech_run-02_events.tsv
+62c97766a7edcd3d277fb43bd8b86eefe30332b0546b968648c2767552672598  11442  sub-04/eeg/sub-04_task-imaginedSpeech_run-00_events.tsv
+a7f5a272f01d48b88d6b3c77de6caa1b9dc90129e5684e728d73295bbf3fe3b5  1865  sub-04/eeg/sub-04_task-imaginedSpeech_run-01_events.tsv
+e26e643142a6ac49362e6c802100592bdeb3a453bdfb332a9d73bdecc336d2d8  1865  sub-04/eeg/sub-04_task-imaginedSpeech_run-02_events.tsv
+9d0f9c103729ef25f73d240d7e5161773ecf4ad159ba837797e3b3ca8192aa79  11442  sub-05/eeg/sub-05_task-imaginedSpeech_run-00_events.tsv
+62582479175bb7b7f86244c7d67e62c079de3670335e71e3b82589f14d946b52  1865  sub-05/eeg/sub-05_task-imaginedSpeech_run-01_events.tsv
+a0e9e1ed337de984f59a13d99fff0304beb0f75f8e8d6f91198828d77b1c6ff9  1865  sub-05/eeg/sub-05_task-imaginedSpeech_run-02_events.tsv
+937d497408de113059c1c3710dff398fcee62aae8b86bfa891c9031c69bdda08  11442  sub-06/eeg/sub-06_task-imaginedSpeech_run-00_events.tsv
+94bf29bef2728c5f8fc599b47829179399751b65060a90be025543ced629eaaa  1865  sub-06/eeg/sub-06_task-imaginedSpeech_run-01_events.tsv
+81fe709e75bd376e35f713830bc5330850769c29e3619094d9d9cc64b71f9cd6  1865  sub-06/eeg/sub-06_task-imaginedSpeech_run-02_events.tsv
+216418b55f9f6b986b6e8525a57787f44bf2d1257b148f56e8309ceccef19d9d  11442  sub-07/eeg/sub-07_task-imaginedSpeech_run-00_events.tsv
+578f71565bf5172d7a1e5468bd22163458db1fbf7d10ba256ee3373f6e7a17f5  1865  sub-07/eeg/sub-07_task-imaginedSpeech_run-01_events.tsv
+51c582bb6abecc86bc8efec411b20f104130af11ce85691e7d5d78a6db2256b3  1865  sub-07/eeg/sub-07_task-imaginedSpeech_run-02_events.tsv
+8ae51af12f5a8578d69fb02bcc8cc3d527064eaefd8592b8eae13ce188beef9c  11442  sub-08/eeg/sub-08_task-imaginedSpeech_run-00_events.tsv
+74900bd7b0916837175e1b72127484a30fb376b24518d03b15b5e9ecf792ceb3  1865  sub-08/eeg/sub-08_task-imaginedSpeech_run-01_events.tsv
+c639faf70c13120d964535df8b59617a4aeda00416727a6c9e9fc4e4ccb4b5a0  1865  sub-08/eeg/sub-08_task-imaginedSpeech_run-02_events.tsv
+d56dc20f94a2985b8b81f1eaa87f8baca5dae965669e3e7638d098c075d62ed7  11442  sub-09/eeg/sub-09_task-imaginedSpeech_run-00_events.tsv
+ede3960405def9d4d4f6a90d6fa9a5dbc3b86ff6f95e06ecdba0d8f8896be03c  1865  sub-09/eeg/sub-09_task-imaginedSpeech_run-01_events.tsv
+1f047be82cad5110cea99b1c55cfde20d9ff0553d69145ea7344a51406bb41cf  1865  sub-09/eeg/sub-09_task-imaginedSpeech_run-02_events.tsv
+f2cfee57326f52de4211f96cabb24abb9cc94194f5b09a7519fc8ea26bac4313  11442  sub-10/eeg/sub-10_task-imaginedSpeech_run-00_events.tsv
+28213d8e69e9277c519fd36429b3a64ace21872886f9e67f80da1608a34ac883  1865  sub-10/eeg/sub-10_task-imaginedSpeech_run-01_events.tsv
+ef56df66f43b4e57595b2cda29b4887e91ace14282c738c7036ab7169a9d8628  1865  sub-10/eeg/sub-10_task-imaginedSpeech_run-02_events.tsv
+23f9b3b1b5b437e9948732408f4587f4ebd7981d04c56026f68f3185c118cf52  11442  sub-11/eeg/sub-11_task-imaginedSpeech_run-00_events.tsv
+c6aab2296bed3fc1f5e981b6ab70c7f36a9d187fbcc113beced0f3ef19beaec3  1865  sub-11/eeg/sub-11_task-imaginedSpeech_run-01_events.tsv
+e001315161b03378926e13e35b4ed514339ae4c05e4d1bc906f7e68f58c4afdb  1865  sub-11/eeg/sub-11_task-imaginedSpeech_run-02_events.tsv
+f4bbdc425d0a34d8ec504d7ca383053ce12664bbaf9441c71108118e01d0771b  11442  sub-12/eeg/sub-12_task-imaginedSpeech_run-00_events.tsv
+047670ed8b27aa91679ce2c17b4f8e694d8aea0d6ea46123cf507ad9defbf665  1865  sub-12/eeg/sub-12_task-imaginedSpeech_run-01_events.tsv
+9848cb5c0025500d9bcf306b99e4c037f328c9fac21f6ab49dbb20ebb86df69b  1865  sub-12/eeg/sub-12_task-imaginedSpeech_run-02_events.tsv
+46b54a0fd4b27d2ee09367e3912a27c8588d5eebb68f02bce9af5b991407dd05  11442  sub-13/eeg/sub-13_task-imaginedSpeech_run-00_events.tsv
+9adcc7a35fe988d9206229a8ca02b1af265ce8744c8049e8f957513998992541  1865  sub-13/eeg/sub-13_task-imaginedSpeech_run-01_events.tsv
+adcd86183af8c86e78e52969f68c4bd92009ce0ce16ec4635b13d782fb34296a  1865  sub-13/eeg/sub-13_task-imaginedSpeech_run-02_events.tsv
+66c065f3b9221f92953b42ab54eacb258d430e75872b9cc516c0e5e654a0f57e  11442  sub-14/eeg/sub-14_task-imaginedSpeech_run-00_events.tsv
+c5c7c7161ec8adb0e5f4a7390e156f4de152ab5b793044e10ce329ea862660f4  1865  sub-14/eeg/sub-14_task-imaginedSpeech_run-01_events.tsv
+7f6556ece8753c0f61b76c9105f36a1429199ad36467221e1257db9a9c338602  1865  sub-14/eeg/sub-14_task-imaginedSpeech_run-02_events.tsv
+f040f9aa946366147dd90f0f7d993d5e175376e9f928bac58c69260acf87738b  11442  sub-15/eeg/sub-15_task-imaginedSpeech_run-00_events.tsv
+e18a5465027ad0c7b8aa6aa4c353e03ef2d2d10c5a675ca8d6a82691db3da9dd  1865  sub-15/eeg/sub-15_task-imaginedSpeech_run-01_events.tsv
+78cdf9b768de3194c8fe7524c17de318d9ab47df39b870efa20ed5ad41f277f0  1865  sub-15/eeg/sub-15_task-imaginedSpeech_run-02_events.tsv
+4a12967b7c227eeaa659182488244a6fbb3d7a415914fa8ba836ea42233adccd  3656  sub-XX/eeg/sub-XX_task-imaginedSpeech_run-0N_channels.tsv   (identical for all 45 recordings)

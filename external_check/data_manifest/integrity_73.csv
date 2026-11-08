@@ -1,0 +1,15 @@
+id,sha256,n_thinking,think_s_min,think_s_max,n_labels,p_file,n_presented,n_planned,presented_first6,labels_first6,labels_eq_presented,labels_subseq_presented,n_classes,min_per_class,sfreq,n_ch,minutes,eog_vchan_ok,windows_inside,status
+MM05,9a04721984d4d1cb,165,4.911,4.989,165,MM05_p.txt,165,270,/uw/ /tiy/ /tiy/ /uw/ /iy/ /m/,/uw/ /tiy/ /tiy/ /uw/ /iy/ /m/,True,True,11,15,1000.0,69,41.3,True,True,PASS
+MM08,12dfa3f5ff1241e7,131,4.989,4.999,131,MM08_p.txt,137,216,/n/ /m/ /piy/ /uw/ /diy/ /n/,/n/ /m/ /piy/ /uw/ /diy/ /n/,False,True,11,11,1000.0,69,38.9,True,True,PASS
+MM09,63f2656790993719,132,4.982,4.999,132,MM09_p.txt,132,216,/n/ /tiy/ /tiy/ /n/ /piy/ /iy/,/n/ /tiy/ /tiy/ /n/ /piy/ /iy/,True,True,11,12,1000.0,69,31.7,True,True,PASS
+MM10,505654389fac97d8,132,4.983,4.999,132,MM10_p.txt,134,216,/m/ /iy/ /m/ /n/ /tiy/ /uw/,/m/ /iy/ /m/ /n/ /tiy/ /uw/,False,True,11,12,1000.0,69,34.4,True,True,PASS
+MM11,cffa77d6b4ca738f,132,4.979,5.045,132,MM11_p.txt,135,216,/iy/ /n/ /n/ /n/ /iy/ /n/,/iy/ /n/ /n/ /iy/ /n/ /diy/,False,True,11,12,1000.0,69,39.4,True,True,PASS
+MM12,a1fe61e8d0fd157d,132,4.971,4.999,132,MM12_p.txt,132,216,/iy/ /m/ /m/ /n/ /m/ /piy/,/iy/ /m/ /m/ /n/ /m/ /piy/,True,True,11,12,1000.0,69,34.8,True,True,PASS
+MM14,e486d3524e91a2eb,132,4.972,4.999,132,MM14_p.txt,133,216,/iy/ /piy/ /tiy/ /piy/ /uw/ /diy/,/iy/ /piy/ /tiy/ /piy/ /uw/ /diy/,False,True,11,12,1000.0,69,34.2,True,True,PASS
+MM15,3af2faad830ea8a7,132,4.838,4.999,132,MM15_p.txt,133,216,/iy/ /iy/ /n/ /tiy/ /tiy/ /piy/,/iy/ /iy/ /n/ /tiy/ /tiy/ /piy/,False,True,11,12,1000.0,69,32.8,True,True,PASS
+MM16,fc6a06fe85426b85,132,4.981,4.999,132,MM16_p.txt,132,216,/piy/ /uw/ /piy/ /tiy/ /diy/ /piy/,/piy/ /uw/ /piy/ /tiy/ /diy/ /piy/,True,True,11,12,1000.0,69,34.3,True,True,PASS
+MM18,7b83016679d522b5,132,4.966,4.999,132,MM18_p.txt,134,216,/tiy/ /iy/ /piy/ /tiy/ /m/ /tiy/,/tiy/ /iy/ /piy/ /tiy/ /m/ /tiy/,False,True,11,12,1000.0,69,34.9,True,True,PASS
+MM19,f188a556ed82a942,132,4.957,4.999,132,MM19_p.txt,134,216,/uw/ /n/ /n/ /iy/ /m/ /m/,/uw/ /n/ /iy/ /m/ /m/ /n/,False,True,11,12,1000.0,69,40.0,True,True,PASS
+MM20,2b7da0614054eb58,132,4.947,4.999,132,MM20_p.txt,132,216,/tiy/ /tiy/ /piy/ /iy/ /piy/ /n/,/tiy/ /tiy/ /piy/ /iy/ /piy/ /n/,True,True,11,12,1000.0,69,35.6,True,True,PASS
+MM21,ebcd108746958a69,132,4.962,4.999,132,MM21_p.txt,133,216,/uw/ /n/ /diy/ /diy/ /uw/ /m/,/uw/ /n/ /diy/ /diy/ /uw/ /m/,False,True,11,12,1000.0,69,34.5,True,True,PASS
+P02,efb38e207153f2b3,165,4.928,4.994,165,P02_p.txt,165,270,/piy/ /piy/ /piy/ /diy/ /iy/ /m/,/piy/ /piy/ /piy/ /diy/ /iy/ /m/,True,True,11,15,1000.0,69,46.0,True,True,PASS

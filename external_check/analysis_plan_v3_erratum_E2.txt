@@ -1,0 +1,51 @@
+Written 2026-10-27 22:19:17
+ERRATUM E-2 TO ANALYSIS PLAN v3 - implementation clarifications (no change to hypotheses, models, decision rule or tests)
+Written while the run code was written and checked on synthetic files only, BEFORE any Tier 2 dataset was decoded.
+Plan v3 sha256 39aebdb7fd1692f21167aea1badfd1eb740a15928f6d8c049d169c3fe041f30a; erratum E-1 sha256 f48eb8710790c4ca288369561cf4b29098257f5732bd8a74e49bdc6c09925531.
+
+E2.1 Sampling rate. Every unit is analysed at 250 Hz, the rate of plan v1, plan v2 and addendum D. Reason: the frozen wavelet building
+     is defined in samples (db4 levels D3-D5 cover about 3.9-31 Hz at 250 Hz but 7.8-62.5 Hz at 500 Hz), and plan v3 3.1 requires CORE
+     exactly as in plan v1/v2 and 4.1 the addendum D protocol unchanged. This supersedes "1000 -> 500 Hz" in 1.4 and native-rate
+     analysis. The EEGNet temporal kernel (125 samples) is therefore identical to addendum B.
+E2.2 Mains. Notch at the larger of the measured 50 / 60 Hz peaks (Welch, median over channels, peak / neighbouring background > 2) plus
+     its first harmonic if > 2, at the native rate before resampling (plan v1 rule: notch at measured peaks). Expected: Aguilera and
+     KaraOne 60 Hz, FEIS 50 Hz; the measured ratios are logged.
+E2.3 Aguilera gamified errors. The sheet's Said entries have the form "<letter said> - <type>" (e.g. "D - Incorrect word",
+     "I - Vocalized before cue"); plan v3 2.1 named two strings on the basis of a misreading. Rule: any entry containing
+     "Incorrect word" or "Vocalized before cue" (any letter, any case) is always excluded; "No word" is included in the primary and
+     excluded in the sensitivity analysis; a single letter A/R/D/I is a correct trial; any other entry stops that participant.
+E2.4 Aguilera gamified trials. Trial = word marker immediately followed by the marker "Spoken <same word>" 1.3-1.5 s later; window
+     0-1.4 s after the word marker. Mazes = three runs separated by the two inter-trial gaps > 3 x the median gap; maze k = sheet TRACK k;
+     each maze's word sequence must equal TRACK k Expected, otherwise the participant is excluded (plan v3 2.1).
+     EEG units from the XDF channel metadata (microvolts / volts); if absent, from the signal size, logged.
+E2.5 Aguilera traditional. EDF channels "Channel 1-24" are named in the XDF header / authors' chanlocs order (same 24-channel system,
+     plan v3 1.2); gyroscope channels dropped. Trial = 3 markers with the same label 1.4 s apart; Label_05 (black-screen dummy) dropped;
+     Label_01-04 = AVANZAR, RETROCEDER, DERECHA, IZQUIERDA (authors' paradigm scripts; MOABB); window from the 2nd marker, 2.8 s
+     (= 7.0-9.8 s of the trial); 40 trials with 10 per word are required.
+E2.6 FEIS. Source Zenodo record 3369178 (file checksum verified against Zenodo, SHA-256 logged). Continuous signal = full_eeg.csv
+     (microvolts, 256 Hz), epochs concatenated in file order; the 1-s gaps between epochs are not in the file, and every junction lies
+     >= 6 s from a thinking window. Trial = the "thinking" stage (1280 samples = 5 s). Virtual EOG vH = F8 - F7, vV = (AF3 + AF4)/2.
+E2.7 KaraOne. Fixed window 4.8 s from the start of each thinking window (shortest thinking window in the dataset: 4.838 s);
+     epoch_inds are taken as MATLAB 1-based sample indices; positions of CB1/CB2 from MNE template "standard_postfixed" (same frame as
+     "standard_1005", identical positions for all shared channels), all other channels "standard_1005"; real EOG = HEO (horizontal) and
+     VEO (vertical) after the same notch and resampling.
+E2.8 Folds and permutations. Stratified 5-fold (shuffled, seed 42) on the trials kept after cleaning; label permutations and sham
+     shuffles within folds (gamified: within mazes). Sensitivity 1.6: five contiguous blocks of the kept trials in recording order.
+E2.9 Preprocessing details. ICA fitted on 1-100 Hz average-referenced epochs from -0.5 s to the window end kept by autoreject pass 1
+     (as addendum D), Picard extended, up to 3000 iterations, n_components = min(channels - 1 - interpolated, MNE rank, eigenvalue gap);
+     convergence and samples per component^2 are logged. Autoreject n_interpolate uses only values below the channel count (FEIS:
+     1, 4, 8). A recording with more than a quarter of its channels bad stops for a decision. Sanity check: median 1-Hz-high-passed
+     EEG SD must lie between 1 and 200 microvolts.
+E2.10 Competitors. MDM (pyriemann, Riemannian metric) and LR_cov (tangent space + logistic regression) on the cov-building covariance,
+     same folds, observed labels only (S2 needs no permutation null). EEGNet-8,2 and ShallowConvNet exactly as addendum B (seeds 42-46,
+     early stopping on a stratified 20 percent of each training fold, per-channel standardisation from the training fold), primary
+     folds only. The sensitivity analyses (contiguous folds; "No word" excluded) are run for CORE, MDM and LR_cov only, because the deep
+     nets already need about 3000 trainings in the primary analysis.
+E2.11 Statistics. S1/S3: per unit, group permutation p (mean of participant nulls), z = Phi^-1(1 - p); Stouffer
+     Z = sum(sqrt(N_u) z_u) / sqrt(sum N_u). Aguilera participant score = mean of traditional and gamified (one alone if the other is
+     missing); its null = mean of the two nulls at each permutation index. S2: per unit, exact one-sided paired sign-flip test of
+     CORE - competitor (all 2^N sign patterns), Stouffer as above, Holm over the 4 competitors. Before the z transform every p is
+     clipped to [1/M, 1 - 1/(2M)], M = number of equally likely outcomes (permutations + 1, or 2^N), so that p = 1 gives a finite z.
+     Condition 6(b): mean CORE - competitor > 0 in each of the three units.
+E2.12 Plan v3 2.3 (>= 5 trials per class) is applied after autoreject and, for gamified, after the error exclusion.
+E2.13 No Tier 2 dataset has been decoded. The run code was checked on synthetic files in the real formats only.
